@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens (see docs/DESIGN_SYSTEM.md)
+   ------------------------------------------------------------------ */
+@theme {
+  --color-paper: #f4f3ef;
+  --color-paper-2: #ecebe6;
+  --color-ink: #111214;
+  --color-ink-2: #3d3f44;
+  --color-ink-3: #5a5d63;
+  --color-rule: #d6d5cf;
+  --color-rule-ink: #2a2c30;
+  --color-accent: #0b6a93;
+  --color-signal: #2bb3e8;
+  --color-on-ink-2: #9a9da3;
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root {
+  --gutter: clamp(20px, 3.2vw, 40px);
+  --maxw: 1320px;
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  scroll-padding-top: 88px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-ink);
+}
+
+/* Focus: always visible for keyboard users */
+:where(a, button, [tabindex], summary, input, textarea, select):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.on-ink :where(a, button, [tabindex]):focus-visible {
+  outline-color: var(--color-signal);
+}
+
+/* ------------------------------------------------------------------
+   Layout primitives
+   ------------------------------------------------------------------ */
+@utility container-site {
+  width: 100%;
+  max-width: calc(var(--maxw) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+@utility grid-site {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+/* ------------------------------------------------------------------
+   Type scale
+   ------------------------------------------------------------------ */
+@utility t-display {
+  font-size: clamp(44px, 7.4vw, 104px);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  font-weight: 500;
+}
+@utility t-h1 {
+  font-size: clamp(40px, 6vw, 80px);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-weight: 500;
+}
+@utility t-h2 {
+  font-size: clamp(30px, 3.6vw, 48px);
+  line-height: 1.06;
+  letter-spacing: -0.028em;
+  font-weight: 500;
+}
+@utility t-h3 {
+  font-size: clamp(20px, 1.8vw, 24px);
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+  font-weight: 500;
+}
+@utility t-lead {
+  font-size: clamp(19px, 1.7vw, 23px);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+@utility t-mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+@utility t-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Long-form prose inside case studies */
+.prose-case > * + * {
+  margin-top: 1.1em;
+}
+.prose-case > p,
+.prose-case > ul > li {
+  color: var(--color-ink-2);
+  max-width: 68ch;
+}
+.prose-case > p strong,
+.prose-case > ul strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.prose-case > ul {
+  list-style: none;
+  padding: 0;
+}
+.prose-case > ul > li {
+  position: relative;
+  padding-left: 1.4em;
+}
+.prose-case > ul > li + li {
+  margin-top: 0.5em;
+}
+.prose-case > ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.78em;
+  width: 0.7em;
+  height: 1px;
+  background: var(--color-ink-3);
+}
+
+/* Inline link style */
+.link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  transition: text-decoration-color 0.2s;
+}
+.link:hover {
+  text-decoration-color: currentColor;
+}
+
+/* ------------------------------------------------------------------
+   Motion
+   ------------------------------------------------------------------ */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+.js .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.js .reveal {
+  transition:
+    opacity 0.6s var(--ease-out-soft),
+    transform 0.6s var(--ease-out-soft);
+  transition-delay: var(--delay, 0ms);
+}
+
+.hero-line {
+  display: block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-line {
+    animation: rise 0.9s var(--ease-out-soft) both;
+    animation-delay: calc(var(--i, 0) * 70ms + 80ms);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Diagram stroke draw-in */
+@media (prefers-reduced-motion: no-preference) {
+  .js .diagram:not(.is-visible) .draw {
+    stroke-dashoffset: var(--len, 600);
+  }
+  .js .diagram .draw {
+    stroke-dasharray: var(--len, 600);
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1.4s var(--ease-out-soft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js .reveal:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Logos rendered as monochrome ink silhouettes */
+.logo-mono {
+  filter: grayscale(1) brightness(0);
+  opacity: 0.82;
+}
+.on-ink .logo-mono {
+  filter: grayscale(1) brightness(0) invert(1);
+}

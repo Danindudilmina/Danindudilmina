@@ -1,0 +1,222 @@
+{
+  "know-the-room/ktr-01": {
+    "width": 2768,
+    "height": 2090,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-01-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-01-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-04": {
+    "width": 2768,
+    "height": 3054,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-04-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-04-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-05": {
+    "width": 1400,
+    "height": 1427,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-05-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-05-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-06": {
+    "width": 1400,
+    "height": 1993,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-06-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-06-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-07": {
+    "width": 1400,
+    "height": 976,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-07-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-07-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-08": {
+    "width": 1400,
+    "height": 1155,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-08-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-08-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-09": {
+    "width": 1400,
+    "height": 1501,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-09-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-09-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-11": {
+    "width": 1400,
+    "height": 927,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-11-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-11-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-13": {
+    "width": 1400,
+    "height": 1572,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-13-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-13-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-14": {
+    "width": 1400,
+    "height": 1549,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-14-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-14-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-15": {
+    "width": 1400,
+    "height": 2013,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-15-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-15-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-16": {
+    "width": 1400,
+    "height": 1595,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-16-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-16-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-18": {
+    "width": 1400,
+    "height": 1324,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-18-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-18-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-20": {
+    "width": 1400,
+    "height": 1382,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-20-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-20-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "know-the-room/ktr-21": {
+    "width": 1400,
+    "height": 610,
+    "srcset": [
+      {
+        "src": "/images/know-the-room/ktr-21-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/know-the-room/ktr-21-1400.webp",
+        "width": 1400
+      }
+    ]
+  },
+  "portrait/portrait": {
+    "width": 600,
+    "height": 600,
+    "srcset": [
+      {
+        "src": "/images/portrait/portrait-600.webp",
+        "width": 600
+      }
+    ]
+  }
+}

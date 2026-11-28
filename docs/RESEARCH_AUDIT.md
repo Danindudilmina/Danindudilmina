@@ -246,3 +246,12 @@ WCAG 2.2 AA (contrast, focus visible, target size 24 px minimum, reduced motion,
 4. Behance image-based content was read visually from screenshots; small text in the hi-fi feature screens (sections 10 to 17 of Know the Room) was not transcribed.
 5. No project files, Figma links or screenshots for commercial work exist in this repository or session.
 6. Best-practice section reflects practitioner consensus rather than a new survey.
+
+---
+
+## 8. Addendum: verification after Phase 2 (28 November 2026)
+
+- **Medium article read in full** (after `medium.com` was allowed). It confirms the Behance wording: "The twelve interviews are modelled… They are not field data," and "Status: concept. Not yet tested with users." The site follows the Medium original.
+- **Public company research** was carried out for Omobio, AIA Sri Lanka, Hutch, Airtel Lanka / Dialog and Hemas. Findings are recorded in `CONTENT_INVENTORY.md` and appear on the site only inside labelled "Public context" boxes with sources.
+- **No public information** was found for "Hemas Care" as a product (public results describe the separate Hemas Health app, which was not assumed to be the same product) or for the Karadana Tea Factory.
+- **LinkedIn** remains unreviewed (auth wall).

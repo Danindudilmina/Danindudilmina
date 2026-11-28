@@ -1,40 +1,59 @@
 # Asset Inventory
 
-Status as of 28 November 2026. **No project asset is stored in this repository yet.**
+Status as of 28 November 2026 (after build).
 
-Approval key: `Approved` · `Pending` (awaiting your confirmation) · `Not requested` · `Missing` (does not exist in session)
+Approval key:
+- `Approved (owner)`: your own work or file, published at your direction
+- `Public, attributed`: an official logo used to identify a client, with a non-endorsement notice in the footer
+- `Missing`: not available in this session
 
-## Assets that exist
+## Assets in the site
 
-| Asset | Project | Type | Source | Genuine | Approval | Redaction | Intended use |
+| File | Project | Type | Source | Genuine | Approval | Redaction | Used on |
 |---|---|---|---|---|---|---|---|
-| `Danindu_Leewanage_CV.pdf` | Global | Resume PDF, 2 pp, 149 KB | Uploaded by you | Yes | Pending | Contains 2 phone numbers. Publish as-is, or a version without phones? | Resume download |
-| CV portrait (embedded in PDF) | Global | Photo, circular crop | CV PDF | Yes | Pending | No | About page, OG image. A high-res original is preferred. |
-| Know the Room case study (Behance, ~20 sections) | 08 | Case study images: diagrams, hi-fi iOS mockups, charts | [Behance](https://www.behance.net/gallery/258171689/Know-the-Room-WhatsApp-Status-Privacy-UX-Case-Study) | Yes (your work; mockups rebuilt from measured iOS values) | Pending | Non-affiliation notice must travel with it | Case study page. **Source files (PNG/SVG exports or Figma) needed**, since screenshots of Behance would be low quality. |
-| Behance UI concepts (Tute Master, Flavora, Wine Shop, Plantation, Coffee Cup) | Archive | Visual UI | Behance | Yes | Not requested | No | Outbound link only |
-| Behance photography (Kandy, Campus) | n/a | Photos | Behance | Yes | Not requested | No | Not used (optional About-page mention) |
-| Behance logo work (TechDoz) | n/a | Branding | Behance | Yes | Not requested | No | Not used |
+| `public/resume/Danindu-Dilmina-Leewanage-CV.pdf` | Global | Resume PDF (149 KB) | Uploaded by you | Yes | Approved (owner): brief asks for the actual CV | Contains your phone numbers, as in the original | Header, footer, home, about |
+| `assets-src/portrait/portrait.png` → `public/images/portrait/*` | Global | Portrait 600×600 | Extracted from the CV PDF | Yes | Approved (owner) | No | About page |
+| `assets-src/know-the-room/ktr-01…21` → `public/images/know-the-room/*` (15 images) | Know the Room | Case-study modules: teardown, diagrams, findings, personas, triage, hi-fi iOS concept screens, metrics | Your published Behance project (CDN originals, 2768 px or 1400 px) | Yes, your work. Concept mockups are labelled as independent, rebuilt from measured iOS screens | Approved (owner) | Non-affiliation notice on the card, the page header and the OG image | Home card, case study |
+| `public/logos/aia.svg` | AIA+ | Logo (wordmark) | Wikimedia Commons, "AIA wordmark logo.svg", marked public domain (text logo) | Official mark | Public, attributed | Shown monochrome | Home row, case header |
+| `public/logos/hutch.png` | Hutch payments, Selfcare | Logo (2019) | Wikimedia Commons, "HUTCH logo 2019.png", marked public domain | Official mark | Public, attributed | Monochrome | Home row, case header |
+| `public/logos/omobio.png` | Message Hub | Logo | omobio.net footer logo | Official mark | Public, attributed. You are an Omobio employee; confirm internal policy | Monochrome; low-res (167×39) | Home row, case header |
+| `public/og/default.png`, `public/og/know-the-room.png` | Global | Social share images | Generated from site fonts and tokens (`scripts/og-images.mjs`) | Typographic, no product imagery | Approved (owner) | No | Meta tags |
+| `public/favicon.svg` | Global | Favicon | Designed for the site | Yes | n/a | No | All pages |
 
-## Assets that are missing
+## Diagrams (not image assets)
 
-| Needed asset | Project | Priority | Notes |
+Seven HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from facts on the CV** and captioned as such. They are explanatory drawings, never product screens:
+
+| Diagram | Based on |
+|---|---|
+| Message Hub object types | CV: carriers, accounts, agreements, products, SMPP/HTTP channels; "flow-first" |
+| AIA+ goals and surfaces | CV: claims, service requests; 500+ responsive screens; 100+ admin screens; AIA design system |
+| Hutch goal-focused journey | CV: bill and reload payments; "goal-focused journey" |
+| Hemas Phase 2 | CV: app + admin portal; after first release; 100+ Phase 2 screens; consistency |
+| Selfcare structure | CV: conflicting CRs fragmenting the interface; Super App proposal (labelled as proposed) |
+| Dashboard hierarchy | CV: "information hierarchy", "most important data first" |
+| Reconnect process | CV: 13 interviews (urban, regional, rural), personas, journey maps, insights, 8-module MVP, phased rollout |
+
+## Missing assets
+
+| Needed | Project | Priority | Why missing |
 |---|---|---|---|
-| Screens, flows, IA diagrams | 01 Message Hub | **Critical** | Flagship. Even 2 to 3 redacted screens + an IA/sitemap diagram transform this case. |
-| Usability test artefacts (plan, task list, findings summary) | 01 Message Hub | High | Redacted is fine |
-| Customer journey maps, selected screens | 02 AIA+ | High | Subject to AIA permission |
-| Before and after flows/screens | 03 Hutch Payment | High | Before/after only if real "before" exists |
-| Phase 2 screens; patient vs admin journey diagram | 04 Hemas Care | Medium | |
-| Super App structure proposal (diagram or deck page) | 05 Hutch Selfcare | Medium | |
-| Dashboard screens, data hierarchy sketches | 06 Hutch Sales, 07 Karadana | Medium | |
-| Research artefacts (personas, journey maps, MVP module map) | 09 Reconnect | Medium | |
-| Any material | 10 Buildora | Low | Early stage |
-| Client logos (SVG) | AIA, Hutch, Airtel, Hemas, Omobio | Low | Only with permission. Plan works without them. |
-| Hi-res portrait | About | Medium | |
-| Figma links (view-only) | All | Helpful | Figma MCP is connected here, so I can read files you share, with your permission per file |
+| Redacted screens, IA/sitemap diagram, usability-test summary | Message Hub | High | Not supplied; confidential by default |
+| Journey maps and selected screens | AIA+ | High | Not supplied; needs AIA permission |
+| Real before/after screens | Hutch payments | High | Not supplied. No before/after is shown without real "before" screens |
+| Phase 2 screens | Hemas Care | Medium | Not supplied |
+| Super App proposal artefact | Hutch Selfcare | Medium | Not supplied |
+| Dashboard screens (redacted data) | Dashboards | Medium | Not supplied |
+| Research artefacts | Reconnect | Medium | Not supplied |
+| Any material | Buildora | Low | Early stage (no page) |
+| Airtel logo | Selfcare | Low | Wikimedia rate limit (HTTP 429) during the build |
+| Hemas logo | Hemas Care | Low | hemas.com returned 502 / unreachable during the build |
+| SVG Omobio logo | Message Hub | Low | Only a small raster is public |
+| Know the Room original exports at 2× | Know the Room | Low | Behance served most modules at 1400 px only |
 
-## Substitution policy (applies until assets arrive)
+## How to add a real asset later
 
-Missing visuals are **not** replaced with generated or mock interfaces. Instead:
-1. Project cards use a typographic editorial cover (project name, domain, index number, scale), clearly not a screenshot.
-2. Case studies may use **structural diagrams drawn from CV-stated facts only** (for example, Message Hub's five domain objects: carriers, accounts, agreements, products, channels), labelled "Diagram: simplified from the project's domain model".
-3. Pages show a visible "Visuals under NDA" or "Visuals in preparation" note rather than an empty frame.
+1. Put the file in `assets-src/<project>/` (e.g. `assets-src/message-hub/ia-overview.png`).
+2. Run `npm run images`.
+3. Add a `figure` block to the project in `content/projects.ts` with `image: "message-hub/ia-overview"`, alt text and a caption that states what is redacted.
+4. Update this table.

@@ -175,3 +175,37 @@ The single source of truth for every claim the website may make.
 - Omobio: permission to name Message Hub and Karadana and to show screens.
 - AIA, Hutch, Airtel, Hemas: permission to show logos and screens; most enterprise contracts restrict this. Default plan: **name the client, no logo, no screens** until you confirm otherwise.
 - Phone numbers: not published on the site unless you ask.
+
+---
+
+## Build-phase decisions (28 November 2026)
+
+Following your direction that the CV is the authoritative source and that client work should be fully represented:
+
+| Decision | Detail |
+|---|---|
+| All seven commercial projects are represented | Five featured (Message Hub, Hutch payments, AIA+, Hemas Care, plus Know the Room as independent), plus Hutch Selfcare and a combined Dashboards page. None are excluded for lack of screenshots. |
+| Contribution vs public context | Every client case study has a dashed "Public context" box with sources. It states that it is context, not project work. All "I did" statements come from CV wording. |
+| Know the Room interviews | Verified against your Medium original and Behance: the 12 interviews are **modelled** (simulated transcripts grounded in published research), and the concept is untested. The site says this in the TL;DR, in a dedicated "A note on the research" section, and with a "Modelled participant" tag on every quote. Your CV says "Conducted 12 discovery interviews"; consider rewording it to match. |
+| Reconnect interviews | Shown as "13 user interviews" per the CV (authoritative). Not independently verified. |
+| Statuses | Only evidence-backed statuses are shown: Usability-tested (Message Hub), Extends a live product (Hemas), CRs delivered · Super App proposed (Selfcare), Concept · not yet user-tested (KTR), In progress (Reconnect), Early stage (Buildora). No "Shipped" claims anywhere. |
+| Dates | Project dates for Omobio client work show the CV role period ("2024 – Present"); Karadana shows 2024 (trainee period). |
+| Hero headline | "I design the structure that makes complex products usable." (recommended option from the strategy). |
+| Availability | Hidden (`availability: null`) until you confirm. The contact copy avoids implying you are job-seeking. |
+| GitHub | `DaninduDilmina99` (as on CV). |
+| Medium | Added to contact links (your public long-form writing). |
+| Phone numbers | Not shown on site pages. They remain inside the CV PDF, as you asked for the actual CV. |
+| "Built by" | The site does not claim you hand-coded it. The About page says the site runs on a documented token system. |
+
+## Public research used (context only)
+
+| Fact used | Source |
+|---|---|
+| SMS hubbing definition; GSMA IR.75 | Wikipedia "SMS hubbing"; GSMA IR.75 PDF |
+| Omobio: Colombo HQ, founded 2011, messaging/A2P/core network portfolio | omobio.net; Omobio exhibitor and press profiles |
+| AIA+ in Sri Lanka: policy management, payments, claims, real-time updates, part of AIA NOVA | LMD coverage |
+| Hutch: Sri Lanka's third-largest mobile operator; self-care app offers card reloads and postpaid bill payments | Wikipedia; App Store listing |
+| Hutch trilingual self-care app introduced 2020 | Sunday Times (PressReader) |
+| My Airtel app; Dialog completed acquisition of Airtel Lanka (June 2024) and amalgamation (Aug 2024) | airtel.lk; dialog.lk |
+| Hemas Holdings: diversified group with healthcare as a core business | hemas.com; Wikipedia |
+| Hemas Care product, Karadana factory | **No public information found; none used** |

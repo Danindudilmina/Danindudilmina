@@ -151,3 +151,11 @@ type Project = {
 ```
 
 A build-time check fails the build if any rendered image has `approval !== "approved"`, or if a quote lacks a source label.
+
+---
+
+## As built (28 November 2026)
+
+- Routes match the sitemap above. `/work/reconnect/` was built as a short case study from CV facts (labelled in progress). Buildora stays an index row with no page.
+- Case-study template as built: breadcrumb → logo/industry/status → title → summary → meta grid → (cover) → "In short" (problem / what I did / result or status) beside the **contribution ledger** → numbered sections (`01.01`, `01.02`…) with public-context boxes, diagrams, figures, quotes, notes → original presentations → next project.
+- Contact is a shared closing section in the footer of every page (`#contact`).
