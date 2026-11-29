@@ -4,6 +4,7 @@ import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 import { ArrowRight, ArrowUpRight, IndexLabel } from "@/components/ui";
 import type { Project } from "@/content/types";
+import { CoverImage } from "@/components/ProjectRow";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -16,32 +17,39 @@ export const metadata: Metadata = {
 function Row({ p }: { p: Project }) {
   const inner = (
     <>
-      <span className="t-mono pt-1 text-accent">{p.index}</span>
+      <span className="relative block aspect-[8/5] overflow-hidden bg-paper-2 ring-1 ring-ink/10">
+        {p.coverImage && (
+          <CoverImage
+            project={p}
+            decorative
+            sizes="(min-width: 768px) 200px, 112px"
+            className="absolute inset-0 h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+          />
+        )}
+      </span>
       <span className="min-w-0">
-        <span className="block text-[clamp(22px,2.4vw,30px)] font-medium leading-tight tracking-[-0.025em] transition-colors group-hover:text-accent">
+        <span className="t-mono block text-accent">{p.index}</span>
+        <span className="mt-1 block text-[clamp(20px,2.2vw,28px)] font-medium leading-tight tracking-[-0.025em] transition-colors group-hover:text-accent">
           {p.title}
         </span>
-        <span className="mt-2 block max-w-[62ch] text-[15px] text-ink-2">{p.summary}</span>
-        <span className="t-mono mt-3 flex flex-wrap gap-x-4 gap-y-1 text-ink-3 md:hidden">
+        <span className="mt-2 hidden max-w-[62ch] text-[15px] text-ink-2 sm:block">{p.summary}</span>
+        <span className="t-mono mt-3 flex flex-wrap gap-x-4 gap-y-1 text-ink-3">
           <span>{p.client}</span>
-          <span>{p.year}</span>
-          {p.status && <span>{p.status}</span>}
+          <span className="hidden sm:inline">{p.industry}</span>
+          {p.status && <span className="text-ink-2">{p.status}</span>}
         </span>
       </span>
-      <span className="hidden text-[15px] text-ink-2 md:block">{p.client}</span>
-      <span className="hidden text-[15px] text-ink-2 md:block">{p.industry}</span>
-      <span className="t-mono hidden text-ink-3 md:block">{p.status ?? p.year}</span>
-      <span className="flex justify-end pt-1">
+      <span className="hidden justify-end pt-1 sm:flex">
         {p.hasPage ? (
           <ArrowRight className="size-5 text-ink-3 transition-transform group-hover:translate-x-1 group-hover:text-ink" />
         ) : (
-          <span className="t-mono text-ink-3">No page yet</span>
+          <span className="t-mono whitespace-nowrap text-ink-3">No page yet</span>
         )}
       </span>
     </>
   );
   const cls =
-    "group grid grid-cols-[2.5rem_1fr_auto] gap-x-4 border-b border-rule py-7 md:grid-cols-[3rem_2.4fr_1fr_1.1fr_1fr_6rem] md:gap-x-6";
+    "group grid grid-cols-[7rem_1fr] items-start gap-x-4 border-b border-rule py-6 sm:grid-cols-[10rem_1fr_auto] md:grid-cols-[12.5rem_1fr_7rem] md:gap-x-8";
   return p.hasPage ? (
     <li className="reveal">
       <Link href={`/work/${p.slug}/`} className={cls}>
@@ -74,14 +82,7 @@ export default function WorkPage() {
           </h2>
           <span className="t-mono text-ink-3">{client.length} projects</span>
         </div>
-        <div className="t-mono hidden grid-cols-[3rem_2.4fr_1fr_1.1fr_1fr_6rem] gap-x-6 border-b border-rule py-3 text-ink-3 md:grid">
-          <span>No.</span>
-          <span>Project</span>
-          <span>Client</span>
-          <span>Industry</span>
-          <span>Status</span>
-          <span />
-        </div>
+
         <ul>
           {client.map((p) => (
             <Row key={p.slug} p={p} />

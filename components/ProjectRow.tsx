@@ -55,6 +55,41 @@ export function TypeCover({ project, dark = false }: { project: Project; dark?: 
   );
 }
 
+/** Art-directed cover image (scripts/covers.mjs). `variant` picks the 8:5 card or 16:9 hero crop. */
+export function CoverImage({
+  project,
+  variant = "cover",
+  priority = false,
+  sizes,
+  decorative = false,
+  className = "",
+}: {
+  project: Project;
+  variant?: "cover" | "hero";
+  priority?: boolean;
+  sizes?: string;
+  decorative?: boolean;
+  className?: string;
+}) {
+  const base = `/images/projects/${project.coverImage}-${variant}`;
+  const [w, h] = variant === "cover" ? [1600, 1000] : [1920, 1080];
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={`${base}.webp`}
+      srcSet={`${base}-${w / 2}.webp ${w / 2}w, ${base}.webp ${w}w`}
+      sizes={sizes ?? (variant === "cover" ? "(min-width: 1024px) 55vw, 100vw" : "(min-width: 1360px) 1320px, 100vw")}
+      width={w}
+      height={h}
+      alt={decorative ? "" : project.coverAlt ?? ""}
+      loading={priority ? "eager" : "lazy"}
+      decoding="async"
+      fetchPriority={priority ? "high" : undefined}
+      className={`block h-auto w-full ${className}`}
+    />
+  );
+}
+
 export function ProjectCover({
   project,
   dark,
@@ -66,17 +101,15 @@ export function ProjectCover({
   priority?: boolean;
   badge?: boolean;
 }) {
-  if (project.cover) {
+  if (project.coverImage) {
     return (
-      <div className="relative aspect-[4/3] overflow-hidden bg-paper-2">
-        <Img
-          id={project.cover}
-          alt=""
+      <div className="relative aspect-[8/5] overflow-hidden bg-paper-2 ring-1 ring-ink/10">
+        <CoverImage
+          project={project}
           priority={priority}
-          sizes="(min-width: 1024px) 55vw, 100vw"
-          className="absolute inset-0 h-full object-cover object-left-top transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.02]"
+          className="absolute inset-0 h-full object-cover transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.02]"
         />
-        {badge && (
+        {badge && project.slug === "know-the-room" && (
           <span className="t-mono absolute bottom-3 left-3 bg-paper/90 px-2 py-1 text-ink-2">
             Independent concept · not affiliated with WhatsApp
           </span>

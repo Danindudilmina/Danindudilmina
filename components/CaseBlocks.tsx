@@ -52,6 +52,26 @@ export function RenderBlock({ block }: { block: Block }): ReactNode {
           {block.caption && <figcaption className="mt-3 text-[14px] leading-relaxed text-ink-3">{block.caption}</figcaption>}
         </figure>
       );
+    case "cover":
+      return (
+        <figure className="reveal !mt-8">
+          <div className="overflow-hidden bg-paper-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/images/projects/${block.name}-cover.webp`}
+              srcSet={`/images/projects/${block.name}-cover-800.webp 800w, /images/projects/${block.name}-cover.webp 1600w`}
+              sizes="(min-width: 1024px) 860px, 100vw"
+              width={1600}
+              height={1000}
+              alt={block.alt}
+              loading="lazy"
+              decoding="async"
+              className="block h-auto w-full"
+            />
+          </div>
+          <figcaption className="mt-3 text-[14px] leading-relaxed text-ink-3">{block.caption}</figcaption>
+        </figure>
+      );
     case "diagram":
       return <Diagram id={block.id} caption={block.caption} alt={block.alt} />;
     case "quote":

@@ -1,0 +1,52 @@
+# Project Image Sources
+
+Cover system created 29 November 2026. Generator: `scripts/covers.mjs` (run `node scripts/covers.mjs`, or pass names to render only some).
+
+## Policy applied
+
+| Rule | How it was applied |
+|---|---|
+| Authenticity first | No cover shows a product interface, screenshot, dashboard, device mockup or AI-generated image. Client covers are abstract compositions built only from facts on the CV or stated by Danindu (object names, goals, phases, portal names, scope). Every case-study hero carries the caption "Cover: an abstract composition built from the project’s stated scope. Not a product screen." |
+| Real logos only from verified files | Logos are embedded from the files in `public/logos/` (sources below). They are never redrawn or approximated. |
+| Public screenshots | **None used.** App Store screenshots of AIA+, Hutch, Airtel and WhatsApp, and press imagery, are publicly visible but not licensed for reuse here, and client screenshots could read as Danindu's deliverables. |
+| Third-party photography | **None used.** Openly licensed candidates were found on Wikimedia Commons (for example "Tea rolling machine – Damro, Nuwara Eliya – Sri Lanka" by Yercaud-elango, CC BY-SA 4.0, and "Stacked bricks.jpg", CC BY-SA 4.0), but `upload.wikimedia.org` rate-limited this environment (HTTP 429) throughout. They are recorded here as options. |
+| AI image generation | **Not used.** The only generator available (Figma AI) is connected to Omobio's team workspace; spending an employer's AI credits on a personal portfolio needs Danindu's explicit approval. |
+| Client colours | Used only inside each client's own cover. |
+
+## Cover files
+
+Each project has: `public/images/projects/<name>-cover.webp` (1600×1000, 8:5) and `-cover-800.webp`; `<name>-hero.webp` (1920×1080, 16:9) and `-hero-960.webp`; `public/og/<name>.png` (1200×630).
+
+| Name | Project / where used | Composition | Third-party elements | Official? | Attribution required | Permission verified | Contextual or evidence |
+|---|---|---|---|---|---|---|---|
+| `message-hub` | Message Hub · home, archive, hero, OG | Five nodes (carriers, accounts, agreements, products, SMPP/HTTP) on one flow line; Omobio navy | Omobio logo | Logo official | No | Employer logo; confirm internal policy | Contextual (abstract) |
+| `enterprise-design-system` | Multi-brand design system · home, archive, hero, OG | Six brand-colour columns on one shared foundation; "Initiative on hold" tag | Hutch, AIA, Hemas, Airtel, Omobio logos; "SOR" as plain text (no logo held) | Logos official | No | Client logos shown nominatively; client permission not verified | Contextual (abstract) |
+| `know-the-room` | Know the Room · home, archive, hero, OG | Danindu's own published cover artwork (cropped to remove outdated methods row) | None | Own work | No | Owner | Genuine own work |
+| `hutch-payment` | Hutch payments · home, archive, hero, OG | Two goal paths (pay a bill, reload) joining at one point; Hutch orange | Hutch logo | Logo official | No | Not verified | Contextual (abstract) |
+| `aia-plus` | AIA+ · home, archive, hero, OG | Arrival lines converging on claims and service requests, leading to an admin bar; AIA red | AIA logo | Logo official | No | Not verified | Contextual (abstract) |
+| `hemas-care` | Hemas Care · home, archive, hero, OG | Patient and admin lanes, Phase 1 dotted, Phase 2 linked; Hemas teal and orange | Hemas logo | Logo official | No | Not verified | Contextual (abstract) |
+| `hutch-selfcare` | Selfcare · archive, hero, OG | Scattered change-request tiles to an ordered proposed structure | Hutch and Airtel logos | Logos official | No | Not verified | Contextual (abstract) |
+| `dashboards` | Dashboards page · archive, hero, OG | Split: Hutch hierarchy (left), Karadana contours (right) | Hutch logo | Logo official | No | Not verified | Contextual (abstract) |
+| `hutch-sales-analytics` | Inside the Dashboards page (Hutch section) | Glance / explore / detail block hierarchy; no data | Hutch logo | Logo official | No | Not verified | Contextual (abstract) |
+| `karadana-dashboard` | Inside the Dashboards page (Karadana section) | Tea-terrain contour lines, one highlighted; no data | None | n/a | No | n/a | Contextual (abstract) |
+| `reconnect` | Reconnect · archive, hero, OG | Network from one centre to urban, regional and rural points; "In progress" tag | None | n/a | No | n/a | Contextual (abstract) |
+| `buildora` | Buildora · archive only (no page); OG generated for future use | Material still life: brick, timber, cement, steel; "Early stage" tag | None | n/a | No | n/a | Contextual (abstract) |
+
+## Logo sources
+
+| File | Source URL | Organisation | Licence / basis |
+|---|---|---|---|
+| `public/logos/aia.svg` | https://commons.wikimedia.org/wiki/File:AIA_wordmark_logo.svg | AIA Group | Marked public domain (text logo) on Commons; trademark of AIA |
+| `public/logos/hutch.png` | https://commons.wikimedia.org/wiki/File:HUTCH_logo_2019.png | Hutchison Telecommunications Lanka | Marked public domain on Commons; trademark of Hutch |
+| `public/logos/omobio.png` | https://www.omobio.net/ (site footer logo) | Omobio (Pvt) Ltd | Official site asset; trademark of Omobio |
+| `public/logos/hemas.png` | https://hemas.com/assets/images/logo/hemas-logo-color.png | Hemas Holdings PLC | Official site asset; trademark of Hemas |
+| `public/logos/airtel.png` | https://www.airtel.lk/wp-content/uploads/2021/05/logo-1.png | Airtel Lanka (now part of Dialog Axiata) | Official site asset (92×24 px, small); trademark of Bharti Airtel |
+
+All logos identify companies Danindu worked for through Omobio. The site footer states that they do not imply endorsement. Trademark rights remain with their owners.
+
+## Upgrade paths (need Danindu)
+
+1. **Genuine project imagery** (redacted screens, IA diagrams, Figma frames): add to `assets-src/`, then use as case-study figures. Covers can then switch to real imagery.
+2. **Photography for Karadana and Buildora**: either allow Wikimedia access again (or download the two Commons files above yourself and add them to `assets-src/`, keeping CC BY-SA attribution), or approve Figma AI generation on a plan you choose. Generated images would be labelled as AI-generated editorial photography.
+3. **SOR logo**: provide it if it can be shown.
+4. **Higher-resolution Airtel and Omobio logos (SVG)**.

@@ -1,5 +1,19 @@
 # QA Report
 
+## Cover image review: 29 November 2026
+
+| Check | Result |
+|---|---|
+| Collection reviewed together (contact sheet of all 12 covers) | Distinct industries read at a glance: telecom navy/orange, insurance red, healthcare teal, design-system multi-colour, tea green, materials sand, community network |
+| Authenticity | No product UI, screenshots, device mockups, real data or AI imagery. Heroes captioned "Not a product screen" |
+| Brand accuracy | Logos embedded from verified files; colours sampled from those logos; client colours only inside their own covers |
+| Status shown in-image where it matters | Multi-brand "Initiative on hold", Reconnect "In progress", Buildora "Early stage" |
+| Dimensions | Card 1600×1000 (8:5), hero 1920×1080 (16:9), OG 1200×630; 50% variants via `srcset` |
+| Weight | Cards 10–55 KB, heroes 12–66 KB (WebP) |
+| Defects fixed during review | Reconnect labels overlapping dots (moved to legend); Karadana label crossing the highlight line; dashboards composite missing the green half background; light covers blending into the page (hairline frame added) |
+| Automated suite after integration | 0 failures (13 URLs × 8 widths, 58 internal URLs incl. all cover files, axe, menu, skip link) |
+
+
 ## Latest run: 29 November 2026 (after content corrections and the new multi-brand case study)
 
 | Check | Result |

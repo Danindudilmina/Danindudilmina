@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getProject, pagedProjects } from "@/content/projects";
 import { site } from "@/content/site";
 import { Ledger, RenderBlock } from "@/components/CaseBlocks";
-import { ProjectCover } from "@/components/ProjectRow";
+import { CoverImage } from "@/components/ProjectRow";
 import { Accented, ArrowRight, ArrowUpRight, IndexLabel, StatusTag } from "@/components/ui";
 
 type Params = { slug: string };
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const p = getProject(slug);
   if (!p) return {};
   const title = `${p.title}${p.kind === "client" ? ` · ${p.client}` : ""}`;
-  const og = p.slug === "know-the-room" ? "/og/know-the-room.png" : "/og/default.png";
+  const og = p.coverImage ? `/og/${p.coverImage}.png` : "/og/default.png";
   return {
     title,
     description: p.summary,
@@ -105,10 +105,15 @@ export default async function CaseStudy({ params }: { params: Promise<Params> })
         </dl>
       </header>
 
-      {p.cover && (
-        <div className="container-site">
-          <ProjectCover project={p} priority badge={false} />
-        </div>
+      {p.coverImage && (
+        <figure className="container-site">
+          <div className="overflow-hidden bg-paper-2 ring-1 ring-ink/10">
+            <CoverImage project={p} variant="hero" priority />
+          </div>
+          <figcaption className="t-mono mt-3 text-ink-3">
+            {p.slug === "know-the-room" ? "Cover artwork from the original case study." : "Cover: an abstract composition built from the project’s stated scope. Not a product screen."}
+          </figcaption>
+        </figure>
       )}
 
       {p.disclaimer && (

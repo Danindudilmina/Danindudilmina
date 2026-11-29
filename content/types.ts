@@ -5,6 +5,7 @@ export type Block =
   | { type: "list"; items: string[] }
   | { type: "figure"; image: string; alt: string; caption?: string; wide?: boolean }
   | { type: "diagram"; id: DiagramId; caption: string; alt: string }
+  | { type: "cover"; name: string; alt: string; caption: string }
   | { type: "quote"; text: string; by: string; simulated?: boolean }
   | { type: "context"; title?: string; body: string[]; sources: Source[] }
   | { type: "note"; title: string; body: string }
@@ -69,6 +70,10 @@ export type Project = {
   summary: string;
   problem: string;
   cover?: string;
+  /** Base name of the art-directed cover in public/images/projects (see scripts/covers.mjs) */
+  coverImage?: string;
+  /** Describes what the cover depicts, including that it is not a product screen */
+  coverAlt?: string;
   coverTerms: string[];
   featured?: number;
   hasPage: boolean;

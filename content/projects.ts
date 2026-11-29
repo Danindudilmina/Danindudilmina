@@ -16,6 +16,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "message-hub",
+    coverImage: "message-hub",
+    coverAlt: "Abstract cover on Omobio navy: five connected nodes labelled carriers, accounts, agreements, products and SMPP/HTTP, joined by one flowing line. Not a product screen.",
     index: "01",
     title: "Message Hub",
     client: "Omobio",
@@ -242,6 +244,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "multi-brand-design-system",
+    coverImage: "enterprise-design-system",
+    coverAlt: "Cover showing six brand-coloured columns for Hutch, AIA, Hemas, Airtel, SOR and Message Hub standing on one shared foundation bar, marked “Initiative on hold”. Not a product screen.",
     index: "02",
     title: "One design system, six admin portals",
     client: "Omobio",
@@ -403,6 +407,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "know-the-room",
+    coverImage: "know-the-room",
+    coverAlt: "Know the Room title artwork from Danindu’s published case study: a dot grid of 312 contacts coloured by audience.",
     index: "03",
     title: "Know the Room",
     client: "Independent concept",
@@ -733,6 +739,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hutch-payments",
+    coverImage: "hutch-payment",
+    coverAlt: "Abstract cover in Hutch orange: two paths labelled pay a bill and reload, each with three steps, joining at one point. Not a product screen.",
     index: "04",
     title: "Online bill & reload payments",
     client: "Hutch",
@@ -845,6 +853,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "aia-plus",
+    coverImage: "aia-plus",
+    coverAlt: "Abstract cover in AIA red: many arrival lines converging on two goals, claims and service requests, which lead to an admin bar. Not a product screen.",
     index: "05",
     title: "AIA+ customer experience",
     client: "AIA",
@@ -955,9 +965,12 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hemas-care",
+    coverImage: "hemas-care",
+    coverAlt: "Abstract cover in Hemas teal: two lanes for the patient app and admin portal, dotted for the live Phase 1 and solid with linked nodes for Phase 2. Not a product screen.",
     index: "06",
     title: "Hemas Care, Phase 2",
     client: "Hemas",
+    logo: { src: "/logos/hemas.png", alt: "Hemas", height: 24 },
     kind: "client",
     industry: "Healthcare",
     type: "Mobile app · Admin portal",
@@ -1048,6 +1061,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hutch-selfcare",
+    coverImage: "hutch-selfcare",
+    coverAlt: "Abstract cover: scattered outlined tiles labelled change requests, then an ordered grid on a solid base labelled proposed structure. Not a product screen.",
     index: "07",
     title: "Selfcare change requests & a Super App proposal",
     client: "Hutch · Airtel",
@@ -1149,6 +1164,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "dashboards",
+    coverImage: "dashboards",
+    coverAlt: "Split abstract cover: left, a hierarchy of blocks from glance to detail in Hutch orange; right, tea-terrain contour lines with one highlighted line. No real data.",
     index: "08",
     title: "Data-dense dashboards",
     client: "Hutch · Karadana",
@@ -1187,6 +1204,12 @@ export const projects: Project[] = [
             type: "p",
             text: "I structured complex sales data for Hutch’s internal sales teams into a clear information hierarchy and data visualisations, giving them one place to track performance.",
           },
+          {
+            type: "cover",
+            name: "hutch-sales-analytics",
+            alt: "Abstract cover in Hutch orange on near-black: one solid block labelled glance, three outlined blocks labelled explore, and a grid of small cells labelled detail. No real data.",
+            caption: "Cover: the glance, explore and detail hierarchy as an abstract composition. Not the dashboard; no real data.",
+          },
           { type: "p", text: "Structuring sales data into a hierarchy means answering three questions:" },
           {
             type: "list",
@@ -1208,6 +1231,12 @@ export const projects: Project[] = [
             text: "During my trainee period at Omobio, I restructured the information architecture of the Karadana Tea Factory dashboard for Phase 2, across 50+ screens. I explored directions through wireframes, user flows and interactive prototypes, so factory decision-makers see the production data that matters most first.",
           },
           {
+            type: "cover",
+            name: "karadana-dashboard",
+            alt: "Abstract cover on deep tea green: contour lines like tea terraces, with one gold line highlighted and labelled the data that matters first. No real data.",
+            caption: "Cover: tea-terrain contours with the one line that matters highlighted. Not the dashboard; no real data.",
+          },
+          {
             type: "diagram",
             id: "dashboard-hierarchy",
             alt: "Three-level diagram of information hierarchy: a glance level with the most important figures, an explore level with trends and comparisons, and a detail level with records.",
@@ -1226,6 +1255,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "reconnect",
+    coverImage: "reconnect",
+    coverAlt: "Abstract network cover: a central node connected to dense urban, mid-distance regional and sparse rural points, marked in progress.",
     index: "09",
     title: "Reconnect",
     client: "Independent product",
@@ -1295,6 +1326,8 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "buildora",
+    coverImage: "buildora",
+    coverAlt: "Abstract still life of building materials: brick courses, timber planks, a cement slab and steel rods, marked early stage.",
     index: "10",
     title: "Buildora",
     client: "Independent product",
