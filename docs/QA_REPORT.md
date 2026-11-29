@@ -1,5 +1,15 @@
 # QA Report
 
+## Product-reference update: 29 November 2026
+
+| Check | Result |
+|---|---|
+| `npx tsc --noEmit`, `next build` | Pass (16 static pages) |
+| Automated suite: 13 URLs × 8 widths, 60 internal URLs (incl. renamed covers and app icons), axe WCAG 2.2 AA, mobile menu, skip link | **0 failures** |
+| Copy checks: em dashes, banned marketing words, old names (`hemas-care`, `hutch-payments`, `hutch-selfcare`, "Hemas Care" outside the CV note) | None found |
+| New external links | 5 Google Play listings: 200. reloadpay.hutch.lk: intermittent (200 earlier; 502 or no response later) |
+
+
 ## Cover image review: 29 November 2026
 
 | Check | Result |

@@ -36,6 +36,14 @@ const logo = {
   hemas: dataUri("public/logos/hemas.png"),
   airtel: dataUri("public/logos/airtel.png"),
 };
+// Official app icons from the public Google Play listings (see docs/PROJECT_IMAGE_SOURCES.md)
+const appIcon = {
+  aia: dataUri("public/logos/apps/aia-plus-sri-lanka.png"),
+  hutchApp: dataUri("public/logos/apps/hutch-app.png"),
+  sandi: dataUri("public/logos/apps/hutch-smart-sandi.png"),
+  hemas: dataUri("public/logos/apps/hemas-health.png"),
+  airtel: dataUri("public/logos/apps/my-airtel.png"),
+};
 const font = {
   sans: dataUri("app/fonts/Geist.woff2"),
   mono: dataUri("app/fonts/GeistMono.woff2"),
@@ -86,10 +94,10 @@ const covers = {
   },
 
   "aia-plus": {
-    title: "AIA+ customer experience",
+    title: "AIA+ Sri Lanka customer experience",
     kicker: "05 · AIA · Insurance",
     bg: "#d41245",
-    logos: [{ src: logo.aia, white: true, h: 54 }],
+    logos: [{ src: appIcon.aia, icon: true, h: 96 }, { src: logo.aia, white: true, h: 46 }],
     art: () => {
       let fan = "";
       for (let i = 0; i < 14; i++) {
@@ -107,9 +115,9 @@ const covers = {
     },
   },
 
-  "hutch-payment": {
-    slug: "hutch-payments",
-    title: "Online bill & reload payments",
+  "hutch-hopp": {
+    slug: "hutch-hopp",
+    title: "HOPP: Hutch reload & bill payment",
     kicker: "04 · Hutch · Digital payments",
     bg: "#f86838",
     logos: [{ src: logo.hutch, white: true, h: 40 }],
@@ -122,11 +130,11 @@ const covers = {
         ${mono(120, 262, "PAY A BILL", "#fff", 16, "start", 0.9)}${mono(120, 662, "RELOAD", "#fff", 16, "start", 0.9)}`),
   },
 
-  "hemas-care": {
-    title: "Hemas Care, Phase 2",
+  "hemas-health": {
+    title: "Hemas Health, Phase 2",
     kicker: "06 · Hemas · Healthcare",
     bg: "#006a80",
-    logos: [{ src: logo.hemas, white: true, h: 60 }],
+    logos: [{ src: appIcon.hemas, icon: true, h: 96 }, { src: logo.hemas, white: true, h: 56 }],
     art: () => {
       const lanes = [380, 640];
       const p2 = [880, 1060, 1240, 1420];
@@ -176,13 +184,13 @@ const covers = {
     },
   },
 
-  "hutch-selfcare": {
-    title: "Selfcare change requests & a Super App proposal",
+  "hutch-app": {
+    title: "Hutch App: change requests & a Super App proposal",
     kicker: "07 · Hutch · Airtel · Self-care",
     bg: "#fbefe9",
     logos: [
-      { src: logo.hutch, white: false, h: 36 },
-      { src: logo.airtel, white: false, h: 30 },
+      { src: appIcon.hutchApp, icon: true, h: 96 },
+      { src: appIcon.airtel, icon: true, h: 96 },
     ],
     art: () => {
       const scattered = [
@@ -250,6 +258,21 @@ const covers = {
     logos: [],
     photo: { src: dataUri("assets-src/know-the-room/ktr-cover.webp"), fit: "contain" },
     art: () => "",
+  },
+
+  "hutch-smart-sandi": {
+    title: "HUTCH SMART SANDI",
+    kicker: "09 · Hutch · Supporting work",
+    bg: "#e8581e",
+    logos: [{ src: appIcon.sandi, icon: true, h: 110 }],
+    tag: { text: "CONTRIBUTION TO BE CONFIRMED", dark: false },
+    art: () => {
+      const hub = [1000, 500];
+      const shops = [[620, 260], [760, 200], [1260, 240], [1380, 420], [1340, 700], [1140, 800], [820, 790], [600, 640], [540, 450], [1180, 520], [880, 360]];
+      return svg(`${dots("#fff", 0.18)}
+        ${shops.map(([x, y]) => `<line x1="${hub[0]}" y1="${hub[1]}" x2="${x}" y2="${y}" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/><rect x="${x - 16}" y="${y - 16}" width="32" height="32" fill="none" stroke="#fff" stroke-width="2.5"/>`).join("")}
+        <circle cx="${hub[0]}" cy="${hub[1]}" r="46" fill="#fff"/>`);
+    },
   },
 
   reconnect: {
@@ -328,13 +351,14 @@ function page(c, w, h, mode) {
   .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:${c.photo?.fit || "cover"};padding:${c.photo?.fit === "contain" ? Math.round(h * 0.06) + "px" : 0}}
   .logos{position:absolute;left:${pad}px;bottom:${(band ? 150 : 0) + pad}px;display:flex;align-items:center;gap:${pad * 0.6}px}
   .logos img.white{filter:brightness(0) invert(1)}
+  .logos img.icon{border-radius:22%;box-shadow:0 0 0 ${Math.max(2, Math.round(w / 600))}px rgba(255,255,255,.9),0 10px 30px rgba(0,0,0,.18)}
   .tag{position:absolute;right:${pad}px;top:${pad}px;font-family:GeistMono;font-size:${Math.round(w / 95)}px;letter-spacing:.12em;padding:.6em .9em;border:1.5px solid ${c.tag?.dark ? "#111214" : "#f4f3ef"};color:${c.tag?.dark ? "#111214" : "#f4f3ef"}}
   .band{position:absolute;left:0;right:0;bottom:0;height:150px;background:#f4f3ef;padding:28px ${pad}px;display:flex;flex-direction:column;justify-content:center;border-top:1px solid #111214}
   .band p{font-family:GeistMono;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#5a5d63}
   .band h1{font-size:46px;font-weight:500;letter-spacing:-.035em;color:#111214;margin-top:8px;line-height:1}
   </style></head><body>
   <div class="art">${c.photo ? `<img class="photo" src="${c.photo.src}"/>` : c.art()}</div>
-  ${c.logos.length ? `<div class="logos">${c.logos.map((l) => `<img src="${l.src}" class="${l.white ? "white" : ""}" style="height:${Math.round((l.h * w) / 1600)}px"/>`).join("")}</div>` : ""}
+  ${c.logos.length ? `<div class="logos">${c.logos.map((l) => `<img src="${l.src}" class="${l.white ? "white" : ""} ${l.icon ? "icon" : ""}" style="height:${Math.round((l.h * w) / 1600)}px"/>`).join("")}</div>` : ""}
   ${c.tag ? `<div class="tag">${c.tag.text}</div>` : ""}
   ${band ? `<div class="band"><p>${c.kicker} · Danindu Dilmina</p><h1>${c.title}</h1></div>` : ""}
   </body></html>`;

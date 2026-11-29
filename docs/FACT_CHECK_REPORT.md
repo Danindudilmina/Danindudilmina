@@ -114,3 +114,18 @@ Date: 29 November 2026. Scope: every factual claim on the website, checked again
 1. **CV:** correct the Know the Room line (see `CONTENT_CORRECTIONS.md` C-01).
 2. **Behance and Medium:** update the Know the Room research wording (C-01).
 3. **Reconnect:** confirm the 13 interviews were with real people. If any were simulated, the page needs the same correction.
+
+## Update: product references (29 November 2026)
+
+| Claim | Source | Status |
+|---|---|---|
+| HOPP = "Hutch Official Payment Page" at reloadpay.hutch.lk; trilingual; Reload / Pay Bill, Scratch Card, Loan | Live page HTML | ✓ (context box) |
+| CV "Hutch online payment flow" is HOPP | DD (mapping supplied) | ✓ |
+| AIA+ Sri Lanka features: policies, payments, claims, rewards; 10K+ installs | Google Play | ✓ (context box) |
+| Hutch App: self-care features; 1M+ installs | Google Play | ✓ (context box) |
+| My Airtel: self-care; 5M+ installs | Google Play | ✓ (context box) |
+| Hemas Health: Hemas Hospitals patient app; health records, appointments; 50K+ installs | Google Play | ✓ (context box) |
+| CV "Hemas Care" is Hemas Health | DD (mapping supplied) | ✓ (noted on page) |
+| HUTCH SMART SANDI retailer app features; 100K+ installs | Google Play | ✓ (public facts only) |
+| Danindu's contribution to Smart Sandi | none | **Not claimed** ("To be confirmed") |
+| Message Hub artifact contents | inaccessible | **Not used** |

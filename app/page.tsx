@@ -22,7 +22,7 @@ const practices = [
     body: "Mapping how people arrive, behave and what they need, and validating structure through usability testing.",
     evidence: [
       { label: "Know the Room", href: "/work/know-the-room/" },
-      { label: "Hutch payments", href: "/work/hutch-payments/" },
+      { label: "HOPP payments", href: "/work/hutch-hopp/" },
     ],
     tags: ["UX research", "Product strategy", "Interaction design"],
   },
@@ -112,6 +112,10 @@ export default function Home() {
                   <li key={c}>{c}</li>
                 ))}
               </ul>
+              <p className="mt-3 text-[15px] text-ink-2">
+                Contributed to AIA+ Sri Lanka, the Hutch App, HOPP, Hemas Health and My Airtel, and own the UX of
+                Omobio’s Message Hub.
+              </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <ButtonLink href="#work">
                   View selected work

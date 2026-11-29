@@ -50,7 +50,7 @@ const capabilities = [
     id: "ia",
     title: "Information architecture & interaction",
     items: ["Flow-first information architecture", "User flows and wireframes", "Interaction design and interface states", "Cognitive load reduction"],
-    used: [{ label: "Message Hub", href: "/work/message-hub/" }, { label: "Hutch payments", href: "/work/hutch-payments/" }],
+    used: [{ label: "Message Hub", href: "/work/message-hub/" }, { label: "HOPP payments", href: "/work/hutch-hopp/" }],
   },
   {
     id: "enterprise",

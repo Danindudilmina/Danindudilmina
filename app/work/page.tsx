@@ -38,6 +38,18 @@ function Row({ p }: { p: Project }) {
           <span className="hidden sm:inline">{p.industry}</span>
           {p.status && <span className="text-ink-2">{p.status}</span>}
         </span>
+        {!p.hasPage && p.external?.map((e) => (
+          <a
+            key={e.href}
+            href={e.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="link mt-2 inline-flex min-h-8 items-center gap-1 text-[15px] text-ink-2"
+          >
+            {e.label} <ArrowUpRight className="size-3" />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        ))}
       </span>
       <span className="hidden justify-end pt-1 sm:flex">
         {p.hasPage ? (

@@ -184,7 +184,9 @@ export default async function CaseStudy({ params }: { params: Promise<Params> })
       <div className="container-site pb-24 md:pb-32">
         {p.external && (
           <div className="border-t border-rule py-10">
-            <p className="t-mono text-ink-3">Original presentations</p>
+            <p className="t-mono text-ink-3">
+              {p.kind === "client" ? "Live product · public reference, not all screens are my work" : "Original presentations"}
+            </p>
             <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2">
               {p.external.map((e) => (
                 <li key={e.href}>

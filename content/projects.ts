@@ -300,7 +300,7 @@ export const projects: Project[] = [
             items: [
               { kicker: "Telecom", title: "Hutch Admin Portal", body: "Telecommunications operator." },
               { kicker: "Insurance", title: "AIA Admin Portal", body: "Admin side of the AIA+ experience (100+ screens on my CV)." },
-              { kicker: "Healthcare", title: "Hemas Admin Portal", body: "Admin side of Hemas Care, which I extended in Phase 2." },
+              { kicker: "Healthcare", title: "Hemas Admin Portal", body: "Admin side of Hemas Health, which I extended in Phase 2." },
               { kicker: "Telecom", title: "Airtel Admin Portal", body: "Telecommunications operator." },
               { kicker: "Portal", title: "SOR Admin Portal", body: "Included in the initiative. Product details are not described here." },
               { kicker: "Omobio product", title: "Message Hub Admin Portal", body: "Omobio’s SMS hubbing platform, where I own the UX." },
@@ -738,16 +738,17 @@ export const projects: Project[] = [
 
   /* ------------------------------------------------------------------ */
   {
-    slug: "hutch-payments",
-    coverImage: "hutch-payment",
-    coverAlt: "Abstract cover in Hutch orange: two paths labelled pay a bill and reload, each with three steps, joining at one point. Not a product screen.",
+    slug: "hutch-hopp",
+    external: [{ label: "HOPP: Hutch Official Payment Page", href: "https://reloadpay.hutch.lk/en" }],
+    coverImage: "hutch-hopp",
+    coverAlt: "Abstract cover in Hutch orange: two paths labelled pay a bill and reload, each with three steps, joining at one point, with the Hutch logo. Not a product screen.",
     index: "04",
-    title: "Online bill & reload payments",
+    title: "HOPP: Hutch reload & bill payment",
     client: "Hutch",
     logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
     kind: "client",
     industry: "Telecommunications · Digital payments",
-    type: "Payment journey redesign",
+    type: "Web payment journey redesign",
     period: ROLE_PERIOD,
     year: "2024–",
     role: "UI/UX Engineer (at Omobio)",
@@ -755,7 +756,7 @@ export const projects: Project[] = [
     scopeFigure: "150+",
     scopeLabel: "screens",
     summary:
-      "Diagnosed cognitive overload in Hutch’s existing online payment flow and redesigned it as a goal-focused journey, so subscribers complete bill and reload payments with less mental effort.",
+      "Diagnosed cognitive overload in Hutch’s online payment flow, HOPP (Hutch Official Payment Page), and redesigned it as a goal-focused journey across 150+ screens, so subscribers can reload or pay a bill with less mental effort.",
     problem:
       "The existing online payment flow asked subscribers to process too much at once for what are simple, frequent goals: pay a bill, or reload.",
     coverTerms: ["Pay bill", "Reload", "Confirm"],
@@ -781,11 +782,12 @@ export const projects: Project[] = [
             type: "context",
             title: "Public context",
             body: [
-              "Hutch (Hutchison Telecommunications Lanka) is Sri Lanka’s third-largest mobile network operator. Its self-care app publicly lists online reloads and postpaid bill payments by credit or debit card among its core features.",
+              "Hutch (Hutchison Telecommunications Lanka) is Sri Lanka’s third-largest mobile network operator. HOPP, the “Hutch Official Payment Page” at reloadpay.hutch.lk, is its public web page for paying without the app. It is trilingual (English, Sinhala, Tamil) and today offers Reload / Pay Bill, Scratch Card and Loan options, starting from entering a mobile number.",
+              "The live page reflects the product as it is now. This case study describes my redesign work, not every element of the current page.",
             ],
             sources: [
+              { label: "HOPP: reloadpay.hutch.lk", href: "https://reloadpay.hutch.lk/en" },
               { label: "Wikipedia: Hutch (Sri Lanka)", href: "https://en.wikipedia.org/wiki/Hutch_(Sri_Lanka)" },
-              { label: "Hutch App on the App Store", href: "https://apps.apple.com/lk/app/hutch-app/id1301125652" },
             ],
           },
           {
@@ -847,16 +849,25 @@ export const projects: Project[] = [
           },
         ],
       },
+      {
+        id: "limits",
+        title: "Outcomes and limitations",
+        accent: "limitations",
+        blocks: [
+          { type: "note", title: "What this case study can and cannot claim", body: "No usage, conversion or completion data is available to me, so no outcomes are claimed. The live HOPP page has continued to evolve; screens there should not be read as my deliverables. Before-and-after comparisons are not shown because I do not hold approved before screens." },
+        ],
+      },
     ],
   },
 
   /* ------------------------------------------------------------------ */
   {
     slug: "aia-plus",
+    external: [{ label: "AIA+ Sri Lanka on Google Play", href: "https://play.google.com/store/apps/details?id=lk.com.aialife.aiaplus&hl=en" }],
     coverImage: "aia-plus",
     coverAlt: "Abstract cover in AIA red: many arrival lines converging on two goals, claims and service requests, which lead to an admin bar. Not a product screen.",
     index: "05",
-    title: "AIA+ customer experience",
+    title: "AIA+ Sri Lanka customer experience",
     client: "AIA",
     logo: { src: "/logos/aia.svg", alt: "AIA", height: 18 },
     kind: "client",
@@ -896,9 +907,11 @@ export const projects: Project[] = [
             type: "context",
             title: "Public context",
             body: [
-              "AIA Insurance Lanka has publicly described AIA+ as a platform that brings policy management, premium payments, claims and real-time transaction updates into one digital experience, as part of AIA NOVA, its digital transformation programme.",
+              "AIA+ Sri Lanka is AIA Insurance Lanka’s customer app. Its public listing describes four pillars: managing policies (details, benefits, documents), premium payments with reminders, submitting and tracking claims, and rewards earned through challenges (AIA Points). AIA has described AIA+ as part of AIA NOVA, its digital transformation programme.",
+              "The live app reflects the product as it is now. Some of it, such as rewards, is outside what my CV describes, and it was built by a wider team.",
             ],
-            sources: [{ label: "LMD: AIA+ launch coverage", href: "https://lmd.lk/?p=248293" }],
+            sources: [
+              { label: "AIA+ Sri Lanka on Google Play", href: "https://play.google.com/store/apps/details?id=lk.com.aialife.aiaplus&hl=en" },{ label: "LMD: AIA+ launch coverage", href: "https://lmd.lk/?p=248293" }],
           },
           {
             type: "p",
@@ -959,16 +972,25 @@ export const projects: Project[] = [
           },
         ],
       },
+      {
+        id: "limits",
+        title: "Outcomes and limitations",
+        accent: "limitations",
+        blocks: [
+          { type: "note", title: "What this case study can and cannot claim", body: "No outcome metrics are available to me. The share of the 600+ screens I personally designed versus the wider team is not broken down here. App Store and Google Play screenshots show today’s product and are not presented as my work." },
+        ],
+      },
     ],
   },
 
   /* ------------------------------------------------------------------ */
   {
-    slug: "hemas-care",
-    coverImage: "hemas-care",
+    slug: "hemas-health",
+    external: [{ label: "Hemas Health on Google Play", href: "https://play.google.com/store/apps/details?id=com.hemashospitals.healthcare&hl=en" }],
+    coverImage: "hemas-health",
     coverAlt: "Abstract cover in Hemas teal: two lanes for the patient app and admin portal, dotted for the live Phase 1 and solid with linked nodes for Phase 2. Not a product screen.",
     index: "06",
-    title: "Hemas Care, Phase 2",
+    title: "Hemas Health, Phase 2",
     client: "Hemas",
     logo: { src: "/logos/hemas.png", alt: "Hemas", height: 24 },
     kind: "client",
@@ -982,7 +1004,7 @@ export const projects: Project[] = [
     scopeFigure: "100+",
     scopeLabel: "Phase 2 screens",
     summary:
-      "Took over the Hemas Care app and admin portal after its first release and designed 100+ Phase 2 screens that extend the live product while keeping patient and admin journeys consistent.",
+      "Took over the Hemas Health patient app and its admin portal after the first release and designed 100+ Phase 2 screens that extend the live product while keeping patient and admin journeys consistent.",
     problem:
       "Phase 2 had to grow a product that real patients and staff were already using, on two connected surfaces, without breaking the patterns they knew.",
     coverTerms: ["Patient app", "Admin portal", "Phase 2"],
@@ -1009,16 +1031,18 @@ export const projects: Project[] = [
             type: "context",
             title: "Public context",
             body: [
-              "Hemas Holdings is a diversified Sri Lankan group with healthcare as one of its core businesses. Public sources do not describe the Hemas Care product itself, so nothing about the product here is taken from them.",
+              "Hemas Health is the patient app of Hemas Hospitals, part of the diversified Sri Lankan group Hemas Holdings. Its public listing describes secure access to personal health records for Hemas Hospitals patients, appointment tracking and access to services, with 50,000+ installs on Google Play.",
+              "The live app reflects the product as it is now, including work by other designers before and after my Phase 2 contribution.",
             ],
             sources: [
+              { label: "Hemas Health on Google Play", href: "https://play.google.com/store/apps/details?id=com.hemashospitals.healthcare&hl=en" },
               { label: "Hemas", href: "https://hemas.com/" },
               { label: "Wikipedia: Hemas Holdings", href: "https://en.wikipedia.org/wiki/Hemas_Holdings" },
             ],
           },
           {
             type: "p",
-            text: "I took over the Hemas Care app and its admin portal after the first release. Designing Phase 2 of a live product is a different job from designing a new one: people already rely on the existing patterns, so every addition has to fit them.",
+            text: "I took over the Hemas Health app and its admin portal after the first release (the project is listed as Hemas Care on my CV). Designing Phase 2 of a live product is a different job from designing a new one: people already rely on the existing patterns, so every addition has to fit them.",
           },
         ],
       },
@@ -1055,16 +1079,24 @@ export const projects: Project[] = [
           },
         ],
       },
+      {
+        id: "limits",
+        title: "Outcomes and limitations",
+        accent: "limitations",
+        blocks: [
+          { type: "note", title: "What this case study can and cannot claim", body: "Phase 2 features are confidential and no clinical, usage or patient outcomes are claimed. The live Hemas Health app includes work before and after my involvement." },
+        ],
+      },
     ],
   },
 
   /* ------------------------------------------------------------------ */
   {
-    slug: "hutch-selfcare",
-    coverImage: "hutch-selfcare",
-    coverAlt: "Abstract cover: scattered outlined tiles labelled change requests, then an ordered grid on a solid base labelled proposed structure. Not a product screen.",
+    slug: "hutch-app",
+    coverImage: "hutch-app",
+    coverAlt: "Abstract cover: scattered outlined tiles labelled change requests, then an ordered grid on a solid base labelled proposed structure, with the official Hutch App and My Airtel app icons. Not a product screen.",
     index: "07",
-    title: "Selfcare change requests & a Super App proposal",
+    title: "Hutch App: change requests & a Super App proposal",
     client: "Hutch · Airtel",
     logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
     kind: "client",
@@ -1075,23 +1107,27 @@ export const projects: Project[] = [
     status: "CRs delivered · Super App proposed",
     role: "UI/UX Engineer (at Omobio)",
     scope: "Agile CR delivery",
+    external: [
+      { label: "Hutch App on Google Play", href: "https://play.google.com/store/apps/details?id=com.omobio.etisalatone&hl=en" },
+      { label: "My Airtel on Google Play", href: "https://play.google.com/store/apps/details?id=com.tsdc.selfcare&hl=en" },
+    ],
     scopeFigure: "CRs",
     scopeLabel: "in Agile sprints",
     summary:
-      "Identified that change requests with conflicting requirements were fragmenting the Hutch Selfcare interface and proposed a Super App approach to give new features a scalable structure. Delivered those CRs, and one for the My Airtel app, within Agile sprints.",
+      "Identified that change requests with conflicting requirements were fragmenting the Hutch App (self-care) interface and proposed a Super App approach to give new features a scalable structure. Delivered those CRs, and one for the My Airtel app, within Agile sprints.",
     problem:
       "Each change request made sense alone. Together, with conflicting requirements, they were fragmenting the app.",
     coverTerms: ["Change requests", "Fragmentation", "Super App"],
     hasPage: true,
     readingTime: "2 min read",
     tldr: {
-      problem: "Change requests with conflicting requirements were fragmenting the Hutch Selfcare interface.",
+      problem: "Change requests with conflicting requirements were fragmenting the Hutch App (self-care) interface.",
       did: "Identified the pattern, proposed a Super App structure for new features, and delivered the CRs in Agile sprints. Separately delivered a CR for My Airtel.",
       result: "CRs delivered. The Super App approach was a proposal.",
     },
     ledger: {
-      designed: "Hutch Selfcare change requests; one change request for the My Airtel app.",
-      proposed: "A Super App structure to give new Hutch Selfcare features a scalable home.",
+      designed: "Change requests for the Hutch App (self-care); one change request for the My Airtel app.",
+      proposed: "A Super App structure to give new Hutch App features a scalable home.",
       implemented: "Change requests delivered within Agile sprints.",
     },
     sections: [
@@ -1104,9 +1140,13 @@ export const projects: Project[] = [
             type: "context",
             title: "Public context",
             body: [
-              "Hutch introduced a trilingual self-care app in 2020. Airtel Lanka offered the My Airtel app for prepaid and postpaid connections; Dialog Axiata completed its acquisition of Airtel Lanka in June 2024 and its amalgamation that August.",
+              "The Hutch App is Hutch Sri Lanka’s self-care app for prepaid and postpaid customers, with 1M+ installs on Google Play. Its public listing covers balance and usage tracking, data, voice and SMS packs, the My Plan pack builder, card reloads and bill payment, multiple numbers, the Cheer Points loyalty programme, instant loans, value-added services and support chat. Hutch introduced it as a trilingual self-care app in 2020.",
+              "My Airtel is Airtel Lanka’s self-care app (5M+ installs). Dialog Axiata completed its acquisition of Airtel Lanka in June 2024 and its amalgamation that August.",
+              "That breadth is the context for the fragmentation problem below. Not every feature listed is my work.",
             ],
             sources: [
+              { label: "Hutch App on Google Play", href: "https://play.google.com/store/apps/details?id=com.omobio.etisalatone&hl=en" },
+              { label: "My Airtel on Google Play", href: "https://play.google.com/store/apps/details?id=com.tsdc.selfcare&hl=en" },
               { label: "Sunday Times: Hutch trilingual self-care app (2020)", href: "https://www.pressreader.com/sri-lanka/sunday-times-sri-lanka/20200315/282965337169238" },
               { label: "Airtel: My Airtel app", href: "https://www.airtel.lk/category/my-airtel-app" },
               { label: "Dialog: acquisition of Airtel Lanka", href: "https://www.dialog.lk/news/dialog-axiata-completes-acquisition-of-airtel-lanka-and-initiates-amalgamation" },
@@ -1121,7 +1161,7 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "Working through the Hutch Selfcare change requests, I identified that requests with conflicting requirements were fragmenting the interface. Delivering each one as specified would keep adding features without a structure to hold them.",
+            text: "Working through the Hutch App change requests, I identified that requests with conflicting requirements were fragmenting the interface. Delivering each one as specified would keep adding features without a structure to hold them.",
           },
           {
             type: "diagram",
@@ -1154,8 +1194,16 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "I also delivered one change request for the My Airtel app within Agile sprints. It is a separate piece of work from the Hutch Selfcare proposal.",
+            text: "I also delivered one change request for the My Airtel app within Agile sprints. It is a separate piece of work from the Hutch App proposal.",
           },
+        ],
+      },
+      {
+        id: "limits",
+        title: "Outcomes and limitations",
+        accent: "limitations",
+        blocks: [
+          { type: "note", title: "What this case study can and cannot claim", body: "The Super App approach was a proposal; whether it was adopted is not claimed. The public Hutch App and My Airtel listings describe the whole products, not my change requests." },
         ],
       },
     ],
@@ -1254,10 +1302,34 @@ export const projects: Project[] = [
 
   /* ------------------------------------------------------------------ */
   {
+    slug: "hutch-smart-sandi",
+    coverImage: "hutch-smart-sandi",
+    coverAlt: "Cover in Hutch orange with the official HUTCH SMART SANDI app icon and an abstract retailer network. Not a product screen.",
+    external: [{ label: "HUTCH SMART SANDI on Google Play", href: "https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en" }],
+    index: "09",
+    title: "HUTCH SMART SANDI",
+    client: "Hutch",
+    logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
+    kind: "client",
+    industry: "Telecommunications · Retail channel",
+    type: "Retailer app (Android)",
+    period: "To be confirmed",
+    year: "TBC",
+    status: "Supporting work · contribution to be confirmed",
+    role: "To be confirmed",
+    summary:
+      "Hutch’s Android app for retailers: digital onboarding of new prepaid and postpaid customers, number selection, reloads and e-cards, QR-code reloads, SIM replacement and a performance dashboard (public listing, 100K+ installs). Listed as related product work; my contribution is not yet documented, so there is no case study.",
+    problem: "Related product work. Contribution details to be documented.",
+    coverTerms: ["Retailers", "Onboarding", "Reloads"],
+    hasPage: false,
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
     slug: "reconnect",
     coverImage: "reconnect",
     coverAlt: "Abstract network cover: a central node connected to dense urban, mid-distance regional and sparse rural points, marked in progress.",
-    index: "09",
+    index: "10",
     title: "Reconnect",
     client: "Independent product",
     kind: "independent",
@@ -1328,7 +1400,7 @@ export const projects: Project[] = [
     slug: "buildora",
     coverImage: "buildora",
     coverAlt: "Abstract still life of building materials: brick courses, timber planks, a cement slab and steel rods, marked early stage.",
-    index: "10",
+    index: "11",
     title: "Buildora",
     client: "Independent product",
     kind: "independent",

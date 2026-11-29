@@ -48,13 +48,14 @@ Local URLs assume `npm run dev`. In production, replace `http://localhost:3000` 
 | 01 Message Hub | http://localhost:3000/work/message-hub/ | Complete (text-led; screens would strengthen it) |
 | 02 One design system, six admin portals | http://localhost:3000/work/multi-brand-design-system/ | Complete; project status **On hold** |
 | 03 Know the Room | http://localhost:3000/work/know-the-room/ | Complete (corrected research method) |
-| 04 Online bill & reload payments (Hutch) | http://localhost:3000/work/hutch-payments/ | Complete (text-led; needs real before/after to add a comparison) |
-| 05 AIA+ customer experience | http://localhost:3000/work/aia-plus/ | Complete (text-led; needs AIA permission for screens) |
-| 06 Hemas Care, Phase 2 | http://localhost:3000/work/hemas-care/ | Complete (text-led; Hemas logo missing) |
-| 07 Selfcare CRs & Super App proposal | http://localhost:3000/work/hutch-selfcare/ | Complete (short) |
+| 04 HOPP: Hutch reload & bill payment | http://localhost:3000/work/hutch-hopp/ | Complete (text-led; needs real before/after to add a comparison) |
+| 05 AIA+ Sri Lanka customer experience | http://localhost:3000/work/aia-plus/ | Complete (text-led; needs AIA permission for screens) |
+| 06 Hemas Health, Phase 2 | http://localhost:3000/work/hemas-health/ | Complete (text-led) |
+| 07 Hutch App: CRs & Super App proposal | http://localhost:3000/work/hutch-app/ | Complete (short) |
 | 08 Data-dense dashboards | http://localhost:3000/work/dashboards/ | Complete (short) |
-| 09 Reconnect | http://localhost:3000/work/reconnect/ | Complete (short; awaiting research artefacts) |
-| 10 Buildora | No page (index row only) | Needs material before a page exists |
+| 09 HUTCH SMART SANDI | No page (work index row with Play link) | Needs Danindu's contribution details |
+| 10 Reconnect | http://localhost:3000/work/reconnect/ | Complete (short; awaiting research artefacts) |
+| 11 Buildora | No page (index row only) | Needs material before a page exists |
 | Resume PDF | http://localhost:3000/resume/Danindu-Dilmina-Leewanage-CV.pdf | Complete |
 | Sitemap / robots | http://localhost:3000/sitemap.xml · http://localhost:3000/robots.txt | Generated at build |
 
@@ -73,6 +74,8 @@ Local URLs assume `npm run dev`. In production, replace `http://localhost:3000` 
 | Design system | [`docs/DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md) |
 | QA report | [`docs/QA_REPORT.md`](QA_REPORT.md) |
 | Deployment | [`docs/DEPLOYMENT.md`](DEPLOYMENT.md) |
+| Portfolio content audit | [`docs/portfolio-content-audit.md`](portfolio-content-audit.md) |
+| Project image sources | [`docs/PROJECT_IMAGE_SOURCES.md`](PROJECT_IMAGE_SOURCES.md) |
 | This handover | [`docs/HANDOVER.md`](HANDOVER.md) |
 
 ## Where content lives

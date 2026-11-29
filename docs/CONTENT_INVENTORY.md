@@ -232,3 +232,15 @@ Following your direction that the CV is the authoritative source and that client
 ### Featured order (homepage)
 
 01 Message Hub · 02 Multi-brand design system · 03 Know the Room · 04 Hutch payments · 05 AIA+ · 06 Hemas Care. Work index adds 07 Hutch Selfcare, 08 Dashboards, 09 Reconnect, 10 Buildora.
+
+## Product names and references (29 November 2026)
+
+| Portfolio entry | Official product | Public reference | Contribution source |
+|---|---|---|---|
+| HOPP | HOPP, Hutch Official Payment Page | https://reloadpay.hutch.lk/en | CV (online payment flow, 150+ screens) |
+| AIA+ Sri Lanka | AIA+ Sri Lanka | Google Play `lk.com.aialife.aiaplus` | CV |
+| Hutch App | Hutch App | Google Play `com.omobio.etisalatone` | CV (Selfcare CRs, Super App proposal) |
+| My Airtel (CR, on Hutch App page) | My Airtel | Google Play `com.tsdc.selfcare` | CV (one CR) |
+| Hemas Health | Hemas Health (CV: "Hemas Care") | Google Play `com.hemashospitals.healthcare` | CV |
+| HUTCH SMART SANDI | HUTCH SMART SANDI | Google Play `com.hutch.retailer` | **None yet**: supporting entry only |
+| Message Hub | Omobio internal product | Claude artifact (inaccessible) | CV + DD |

@@ -27,7 +27,7 @@ export const experience = [
     org: "Omobio (Pvt) Ltd",
     period: "Aug 2024 – Present",
     place: "Colombo",
-    note: "UX for enterprise telecom, insurance and healthcare products: Message Hub (including its migration to Omobio design tokens), AIA+, Hutch, Hemas Care and My Airtel. Contributing to the design-system direction of a shared multi-brand system for six admin portals (on hold).",
+    note: "UX for enterprise telecom, insurance and healthcare products: Message Hub (including its migration to Omobio design tokens), AIA+ Sri Lanka, Hutch (HOPP and the Hutch App), Hemas Health and My Airtel. Contributing to the design-system direction of a shared multi-brand system for six admin portals (on hold).",
   },
   {
     role: "Trainee UI/UX Engineer",
