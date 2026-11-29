@@ -68,3 +68,16 @@ I cannot edit Behance or Medium from this environment. Until those are updated, 
 | About · Design systems | Two new entries (multi-brand initiative, Message Hub migration) |
 | Experience timeline | Associate role note mentions both |
 | Explicitly not claimed | Completion, implementation, deployment, any portal migrated, results, token names, component counts, the meaning of "SOR" |
+
+## C-04 · HUTCH SMART SANDI mapping (29 November 2026)
+
+**Correction from Danindu:** HUTCH SMART SANDI is the public product reference for the **Hutch Sales Analytics Dashboard**, not a separate retailer-app project.
+
+| Website change | Detail |
+|---|---|
+| Removed | Separate "HUTCH SMART SANDI" supporting entry, its "Contribution to be confirmed" label and its cover |
+| New case study | `/work/hutch-sales-analytics/` "Hutch Sales Analytics Dashboard": information hierarchy and data visualisation only; SMART SANDI Play listing as public product reference; context box states public screens are not Danindu's dashboard designs; no features, screen counts or outcomes claimed |
+| Split | Karadana moved to its own page `/work/karadana-dashboard/`; the combined Dashboards page and split cover were removed |
+| Covers | Hutch Sales Analytics cover carries the official SMART SANDI app icon and Hutch logo |
+| Home / About / experience | Links and product line updated |
+| Kept distinct | HOPP (online reload and payment) · Hutch App (self-care and Super App proposal) · Hutch Sales Analytics Dashboard (sales data hierarchy and visualisation) |

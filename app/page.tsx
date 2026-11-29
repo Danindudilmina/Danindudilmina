@@ -12,7 +12,7 @@ const practices = [
     body: "Information architecture, workflows and data-dense interfaces for products where one task crosses many objects.",
     evidence: [
       { label: "Message Hub", href: "/work/message-hub/" },
-      { label: "Dashboards", href: "/work/dashboards/" },
+      { label: "Hutch Sales Analytics", href: "/work/hutch-sales-analytics/" },
     ],
     tags: ["Enterprise UX", "Information architecture", "Data-intensive interfaces"],
   },
@@ -113,8 +113,8 @@ export default function Home() {
                 ))}
               </ul>
               <p className="mt-3 text-[15px] text-ink-2">
-                Contributed to AIA+ Sri Lanka, the Hutch App, HOPP, Hemas Health and My Airtel, and own the UX of
-                Omobio’s Message Hub.
+                Contributed to AIA+ Sri Lanka, HOPP, the Hutch App, the Hutch Sales Analytics Dashboard, Hemas Health
+                and My Airtel, and own the UX of Omobio’s Message Hub.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <ButtonLink href="#work">

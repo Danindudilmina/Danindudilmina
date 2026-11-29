@@ -16,7 +16,8 @@ Final review of the whole portfolio, 29 November 2026. Each page was checked for
 | AIA+ | `/work/aia-plus/` | Complete, text-led | Context, journeys, surfaces, design system | AIA logo; 1 diagram | Needs AIA permission for screens |
 | Hemas Care | `/work/hemas-care/` | Complete, text-led | Context, two sides, Phase 2 | 1 diagram; no logo (download failed) | |
 | Hutch Selfcare | `/work/hutch-selfcare/` | Complete, short | Context, fragmentation, proposal, My Airtel | Hutch logo; 1 diagram | |
-| Dashboards | `/work/dashboards/` | Complete, short | Hutch Sales Analytics, Karadana Phase 2 | 1 diagram | |
+| Hutch Sales Analytics Dashboard | `/work/hutch-sales-analytics/` | Complete, short | Product reference, hierarchy, limits | Cover with SMART SANDI icon; 1 diagram | |
+| Karadana Tea Factory Dashboard | `/work/karadana-dashboard/` | Complete, short | Restructure, method, diagram | 1 diagram | |
 | Reconnect | `/work/reconnect/` | Complete, short | Research, scope, status | 1 diagram | Awaiting research artefacts |
 | 404 | any missing URL | Complete | | | |
 

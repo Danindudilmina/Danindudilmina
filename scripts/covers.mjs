@@ -208,9 +208,9 @@ const covers = {
 
   "hutch-sales-analytics": {
     title: "Hutch Sales Analytics Dashboard",
-    kicker: "08 · Hutch · Sales analytics",
+    kicker: "08 · Hutch · Public reference: HUTCH SMART SANDI",
     bg: "#16171a",
-    logos: [{ src: logo.hutch, white: true, h: 36 }],
+    logos: [{ src: appIcon.sandi, icon: true, h: 96 }, { src: logo.hutch, white: true, h: 36 }],
     art: () => {
       let detail = "";
       for (let r = 0; r < 3; r++) for (let c = 0; c < 14; c++)
@@ -225,8 +225,8 @@ const covers = {
   },
 
   "karadana-dashboard": {
-    title: "Karadana Tea Factory dashboard",
-    kicker: "08 · Karadana · Tea manufacturing",
+    title: "Karadana Tea Factory Dashboard",
+    kicker: "09 · Karadana · Tea manufacturing",
     bg: "#173226",
     logos: [],
     art: () => {
@@ -242,15 +242,6 @@ const covers = {
     },
   },
 
-  dashboards: {
-    title: "Data-dense dashboards",
-    kicker: "08 · Hutch · Karadana",
-    bg: "#16171a",
-    logos: [{ src: logo.hutch, white: true, h: 32 }],
-    art: () =>
-      `<div style="display:flex;width:100%;height:100%"><div style="width:50%;height:100%">${covers["hutch-sales-analytics"].art()}</div><div style="width:50%;height:100%;border-left:2px solid #f4f3ef">${covers["karadana-dashboard"].art()}</div></div>`,
-  },
-
   "know-the-room": {
     title: "Know the Room",
     kicker: "03 · Independent concept · Not affiliated with WhatsApp",
@@ -258,21 +249,6 @@ const covers = {
     logos: [],
     photo: { src: dataUri("assets-src/know-the-room/ktr-cover.webp"), fit: "contain" },
     art: () => "",
-  },
-
-  "hutch-smart-sandi": {
-    title: "HUTCH SMART SANDI",
-    kicker: "09 · Hutch · Supporting work",
-    bg: "#e8581e",
-    logos: [{ src: appIcon.sandi, icon: true, h: 110 }],
-    tag: { text: "CONTRIBUTION TO BE CONFIRMED", dark: false },
-    art: () => {
-      const hub = [1000, 500];
-      const shops = [[620, 260], [760, 200], [1260, 240], [1380, 420], [1340, 700], [1140, 800], [820, 790], [600, 640], [540, 450], [1180, 520], [880, 360]];
-      return svg(`${dots("#fff", 0.18)}
-        ${shops.map(([x, y]) => `<line x1="${hub[0]}" y1="${hub[1]}" x2="${x}" y2="${y}" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/><rect x="${x - 16}" y="${y - 16}" width="32" height="32" fill="none" stroke="#fff" stroke-width="2.5"/>`).join("")}
-        <circle cx="${hub[0]}" cy="${hub[1]}" r="46" fill="#fff"/>`);
-    },
   },
 
   reconnect: {

@@ -1211,84 +1211,154 @@ export const projects: Project[] = [
 
   /* ------------------------------------------------------------------ */
   {
-    slug: "dashboards",
-    coverImage: "dashboards",
-    coverAlt: "Split abstract cover: left, a hierarchy of blocks from glance to detail in Hutch orange; right, tea-terrain contour lines with one highlighted line. No real data.",
+    slug: "hutch-sales-analytics",
+    coverImage: "hutch-sales-analytics",
+    coverAlt: "Abstract cover in Hutch orange on near-black: one solid block labelled glance, three outlined blocks labelled explore and a grid of small cells labelled detail, with the official HUTCH SMART SANDI app icon and the Hutch logo. No real data and not a product screen.",
+    external: [
+      { label: "HUTCH SMART SANDI on Google Play (public product reference)", href: "https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en" },
+    ],
     index: "08",
-    title: "Data-dense dashboards",
-    client: "Hutch · Karadana",
+    title: "Hutch Sales Analytics Dashboard",
+    client: "Hutch",
+    logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
     kind: "client",
-    industry: "Telecommunications sales · Tea manufacturing",
-    type: "Enterprise analytics dashboards",
-    period: "2024",
-    year: "2024",
+    industry: "Telecommunications · Sales analytics",
+    type: "Analytics dashboard · Data visualisation",
+    period: ROLE_PERIOD,
+    year: "2024–",
     role: "UI/UX Engineer (at Omobio)",
-    scope: "Two dashboards",
-    scopeFigure: "50+",
-    scopeLabel: "screens (Karadana Phase 2)",
+    scope: "Information hierarchy · data visualisation",
     summary:
-      "Two dashboards with the same core problem: put the data that matters most first. A sales analytics dashboard for Hutch’s internal sales teams, and the Phase 2 information architecture of the Karadana Tea Factory dashboard.",
+      "Structuring complex sales data into a clear information hierarchy and designing data visualisations that make it easier to understand and analyse. HUTCH SMART SANDI is the public product reference for this work.",
     problem:
-      "Dense operational data is only useful when the most important numbers are the first thing people see.",
-    coverTerms: ["Information hierarchy", "Data visualisation", "Production data"],
+      "Sales data arrives as many numbers at once. Without a hierarchy, people have to work out for themselves what matters, what is changing and what explains it.",
+    coverTerms: ["Information hierarchy", "Data visualisation", "Sales data"],
     hasPage: true,
-    readingTime: "3 min read",
+    readingTime: "2 min read",
     tldr: {
-      problem: "Complex sales and production data that decision-makers need to read quickly.",
-      did: "Structured Hutch’s sales data into a clear hierarchy and visualisations; restructured the Karadana dashboard IA (Phase 2, 50+ screens) through wireframes, user flows and interactive prototypes.",
-      result: "One place for sales teams to track performance; factory decision-makers see the most important production data first.",
+      problem: "Complex sales data that was hard to read and analyse as a whole.",
+      did: "Structured the data into a clear information hierarchy and designed the data visualisations.",
+      result: "Sales information that is easier to understand and analyse, with one place to track performance.",
     },
     ledger: {
-      designed: "Hutch Sales Analytics: information hierarchy and data visualisations. Karadana Phase 2: IA restructure, wireframes, user flows and interactive prototypes across 50+ screens.",
-      confidential: "All business and production data.",
+      designed: "The information hierarchy for complex sales data, and the data visualisations.",
+      confidential: "All sales data, dashboard screens and metrics.",
     },
     sections: [
       {
-        id: "hutch-sales",
-        title: "Hutch Sales Analytics Dashboard",
-        accent: "Sales Analytics",
+        id: "context",
+        title: "The product behind the numbers",
+        accent: "behind",
         blocks: [
           {
-            type: "p",
-            text: "I structured complex sales data for Hutch’s internal sales teams into a clear information hierarchy and data visualisations, giving them one place to track performance.",
-          },
-          {
-            type: "cover",
-            name: "hutch-sales-analytics",
-            alt: "Abstract cover in Hutch orange on near-black: one solid block labelled glance, three outlined blocks labelled explore, and a grid of small cells labelled detail. No real data.",
-            caption: "Cover: the glance, explore and detail hierarchy as an abstract composition. Not the dashboard; no real data.",
-          },
-          { type: "p", text: "Structuring sales data into a hierarchy means answering three questions:" },
-          {
-            type: "list",
-            items: [
-              "Decide what is a headline, what is a trend, and what is a detail.",
-              "Choose visualisations by the question each one answers.",
-              "Bring scattered views into one place, so performance is tracked consistently.",
+            type: "context",
+            title: "Public product reference",
+            body: [
+              "HUTCH SMART SANDI is the public product reference for this work. It is Hutch Sri Lanka’s app for its retail network, listed in Google Play’s Business category with 100K+ installs. Its public listing describes retailer services such as digital customer onboarding and reloads, and a dashboard to monitor performance.",
+              "The screens in the public listing show the product as it is today. They are not presented as my dashboard designs.",
+            ],
+            sources: [
+              { label: "HUTCH SMART SANDI on Google Play", href: "https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en" },
             ],
           },
         ],
       },
       {
-        id: "karadana",
-        title: "Karadana Tea Factory dashboard, Phase 2",
-        accent: "Phase 2",
+        id: "hierarchy",
+        title: "From a wall of numbers to a hierarchy",
+        accent: "hierarchy",
         blocks: [
           {
             type: "p",
-            text: "During my trainee period at Omobio, I restructured the information architecture of the Karadana Tea Factory dashboard for Phase 2, across 50+ screens. I explored directions through wireframes, user flows and interactive prototypes, so factory decision-makers see the production data that matters most first.",
+            text: "My contribution was to structure complex sales data into a clear information hierarchy and to design the data visualisations, so the information is easier to understand and analyse.",
           },
+          { type: "p", text: "Structuring sales data into a hierarchy comes down to three decisions:" },
           {
-            type: "cover",
-            name: "karadana-dashboard",
-            alt: "Abstract cover on deep tea green: contour lines like tea terraces, with one gold line highlighted and labelled the data that matters first. No real data.",
-            caption: "Cover: tea-terrain contours with the one line that matters highlighted. Not the dashboard; no real data.",
+            type: "list",
+            items: [
+              "What is a headline, what is a trend, and what is a detail.",
+              "Which visualisation answers each question best, chosen by the question rather than by habit.",
+              "How scattered views come together in one place, so performance is read consistently.",
+            ],
           },
           {
             type: "diagram",
             id: "dashboard-hierarchy",
             alt: "Three-level diagram of information hierarchy: a glance level with the most important figures, an explore level with trends and comparisons, and a detail level with records.",
-            caption: "Diagram: the hierarchy principle behind both dashboards. No real data is shown.",
+            caption: "Diagram: the hierarchy principle behind the dashboard. No real data, screens or metrics are shown.",
+          },
+        ],
+      },
+      {
+        id: "limits",
+        title: "Outcomes and limitations",
+        accent: "limitations",
+        blocks: [
+          {
+            type: "note",
+            title: "What this case study can and cannot claim",
+            body: "Sales data, dashboard screens and metrics are confidential, so none are shown. No screen counts, analytics capabilities or business outcomes are claimed beyond the contribution described above.",
+          },
+        ],
+      },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "karadana-dashboard",
+    coverImage: "karadana-dashboard",
+    coverAlt: "Abstract cover on deep tea green: contour lines like tea terraces, with one gold line highlighted and labelled the data that matters first. No real data and not a product screen.",
+    index: "09",
+    title: "Karadana Tea Factory Dashboard",
+    client: "Karadana Tea Factory",
+    kind: "client",
+    industry: "Manufacturing · Tea production",
+    type: "Production dashboard · Information architecture",
+    period: "Feb – Aug 2024",
+    year: "2024",
+    role: "Trainee UI/UX Engineer (at Omobio)",
+    scope: "50+ screens (Phase 2)",
+    summary:
+      "Restructured the information architecture of the Karadana Tea Factory dashboard for Phase 2 across 50+ screens, exploring directions through wireframes, user flows and interactive prototypes, so factory decision-makers see the production data that matters most first.",
+    problem:
+      "A factory dashboard is only useful if the production data that matters most is the first thing decision-makers see.",
+    coverTerms: ["Production data", "Information architecture", "Phase 2"],
+    hasPage: true,
+    readingTime: "2 min read",
+    tldr: {
+      problem: "Production data that decision-makers needed to read quickly, in a dashboard entering its second phase.",
+      did: "Restructured the information architecture (Phase 2, 50+ screens) through wireframes, user flows and interactive prototypes.",
+      result: "A structure that puts the most important production data first.",
+    },
+    ledger: {
+      designed: "Phase 2 information architecture across 50+ screens; wireframes, user flows and interactive prototypes.",
+      confidential: "All production data and dashboard screens.",
+    },
+    sections: [
+      {
+        id: "restructure",
+        title: "Putting the right data first",
+        accent: "first",
+        blocks: [
+          {
+            type: "p",
+            text: "During my trainee period at Omobio, I restructured the information architecture of the Karadana Tea Factory dashboard for Phase 2, across 50+ screens, so factory decision-makers see the production data that matters most first.",
+          },
+          {
+            type: "cards",
+            columns: 3,
+            items: [
+              { kicker: "01", title: "Wireframes", body: "Explore alternative structures quickly, before visual detail." },
+              { kicker: "02", title: "User flows", body: "Check how decision-makers move from a headline to the detail behind it." },
+              { kicker: "03", title: "Interactive prototypes", body: "Make the proposed structure tangible enough to review." },
+            ],
+          },
+          {
+            type: "diagram",
+            id: "dashboard-hierarchy",
+            alt: "Three-level diagram of information hierarchy: a glance level with the most important figures, an explore level with trends and comparisons, and a detail level with records.",
+            caption: "Diagram: the hierarchy principle behind the restructure. No real data is shown.",
           },
           {
             type: "note",
@@ -1298,30 +1368,6 @@ export const projects: Project[] = [
         ],
       },
     ],
-  },
-
-  /* ------------------------------------------------------------------ */
-  {
-    slug: "hutch-smart-sandi",
-    coverImage: "hutch-smart-sandi",
-    coverAlt: "Cover in Hutch orange with the official HUTCH SMART SANDI app icon and an abstract retailer network. Not a product screen.",
-    external: [{ label: "HUTCH SMART SANDI on Google Play", href: "https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en" }],
-    index: "09",
-    title: "HUTCH SMART SANDI",
-    client: "Hutch",
-    logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
-    kind: "client",
-    industry: "Telecommunications · Retail channel",
-    type: "Retailer app (Android)",
-    period: "To be confirmed",
-    year: "TBC",
-    status: "Supporting work · contribution to be confirmed",
-    role: "To be confirmed",
-    summary:
-      "Hutch’s Android app for retailers: digital onboarding of new prepaid and postpaid customers, number selection, reloads and e-cards, QR-code reloads, SIM replacement and a performance dashboard (public listing, 100K+ installs). Listed as related product work; my contribution is not yet documented, so there is no case study.",
-    problem: "Related product work. Contribution details to be documented.",
-    coverTerms: ["Retailers", "Onboarding", "Reloads"],
-    hasPage: false,
   },
 
   /* ------------------------------------------------------------------ */

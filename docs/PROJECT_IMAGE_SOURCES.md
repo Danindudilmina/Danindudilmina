@@ -1,16 +1,17 @@
 # Project Image Sources
 
+> **Correction, 29 November 2026 (later).** HUTCH SMART SANDI is the public product reference for the **Hutch Sales Analytics Dashboard**, not a separate project. The separate Smart Sandi entry and its cover were removed; its official icon now appears on the Hutch Sales Analytics cover. The combined Dashboards page and its split cover were replaced by two case studies with their own covers (`hutch-sales-analytics`, `karadana-dashboard`).
+>
 > **Update, 29 November 2026 (product references).** Covers were renamed to the real products (`hutch-hopp`, `hemas-health`, `hutch-app`) and a `hutch-smart-sandi` cover was added. Official **app icons** from the Google Play listings now appear on the AIA+, Hemas Health, Hutch App (with My Airtel) and Smart Sandi covers. **Google Play screenshots were reviewed for research but not published**: they are copyrighted by AIA, Hutch, Hemas Hospitals and Airtel/Dialog, reuse permission is not verified, and they show today's live products, which include work by many people. No screenshots were downloaded into the repository.
 
 | Asset | Source URL | Organisation | Type | Official / own / editorial | Permission notes |
 |---|---|---|---|---|---|
 | `public/logos/apps/aia-plus-sri-lanka.png` | https://play.google.com/store/apps/details?id=lk.com.aialife.aiaplus&hl=en | AIA Insurance Lanka | App icon (512 px) | Official product mark | Nominative identification only; permission not verified |
 | `public/logos/apps/hutch-app.png` | https://play.google.com/store/apps/details?id=com.omobio.etisalatone&hl=en | Hutch Sri Lanka | App icon | Official product mark | As above |
-| `public/logos/apps/hutch-smart-sandi.png` | https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en | Hutch Sri Lanka | App icon | Official product mark | As above |
+| `public/logos/apps/hutch-smart-sandi.png` | https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en | Hutch Sri Lanka | App icon | Official product mark, used as the **public product reference for the Hutch Sales Analytics Dashboard** | Nominative identification only; public app screens are not presented as Danindu's dashboard designs |
 | `public/logos/apps/hemas-health.png` | https://play.google.com/store/apps/details?id=com.hemashospitals.healthcare&hl=en | Hemas Hospitals | App icon | Official product mark | As above |
 | `public/logos/apps/my-airtel.png` | https://play.google.com/store/apps/details?id=com.tsdc.selfcare&hl=en | Airtel Lanka | App icon | Official product mark | As above |
 | `public/images/projects/hutch-hopp-*` | Composition; HOPP referenced at https://reloadpay.hutch.lk/en | — | Cover | Editorial (abstract) + Hutch logo | No HOPP imagery used |
-| `public/images/projects/hutch-smart-sandi-*` | Composition + Smart Sandi icon | — | Cover | Editorial + official icon | Tag "Contribution to be confirmed" |
 | Message Hub artifact | https://claude.ai/artifact/8m6ZYgqno5DgktxF2PS5mq | Unknown | — | Not accessible | Not used |
 
 Cover system created 29 November 2026. Generator: `scripts/covers.mjs` (run `node scripts/covers.mjs`, or pass names to render only some).
@@ -39,9 +40,8 @@ Each project has: `public/images/projects/<name>-cover.webp` (1600×1000, 8:5) a
 | `aia-plus` | AIA+ · home, archive, hero, OG | Arrival lines converging on claims and service requests, leading to an admin bar; AIA red | AIA logo | Logo official | No | Not verified | Contextual (abstract) |
 | `hemas-health` (was `hemas-care`) | Hemas Care · home, archive, hero, OG | Patient and admin lanes, Phase 1 dotted, Phase 2 linked; Hemas teal and orange | Hemas logo | Logo official | No | Not verified | Contextual (abstract) |
 | `hutch-app` (was `hutch-selfcare`) | Selfcare · archive, hero, OG | Scattered change-request tiles to an ordered proposed structure | Hutch and Airtel logos | Logos official | No | Not verified | Contextual (abstract) |
-| `dashboards` | Dashboards page · archive, hero, OG | Split: Hutch hierarchy (left), Karadana contours (right) | Hutch logo | Logo official | No | Not verified | Contextual (abstract) |
-| `hutch-sales-analytics` | Inside the Dashboards page (Hutch section) | Glance / explore / detail block hierarchy; no data | Hutch logo | Logo official | No | Not verified | Contextual (abstract) |
-| `karadana-dashboard` | Inside the Dashboards page (Karadana section) | Tea-terrain contour lines, one highlighted; no data | None | n/a | No | n/a | Contextual (abstract) |
+| `hutch-sales-analytics` | Hutch Sales Analytics Dashboard · home, archive, hero, OG | Glance / explore / detail block hierarchy; no data | HUTCH SMART SANDI app icon (public product reference), Hutch logo | Official marks | No | Not verified | Contextual (abstract) |
+| `karadana-dashboard` | Karadana Tea Factory Dashboard · archive, hero, OG | Tea-terrain contour lines, one highlighted; no data | None | n/a | No | n/a | Contextual (abstract) |
 | `reconnect` | Reconnect · archive, hero, OG | Network from one centre to urban, regional and rural points; "In progress" tag | None | n/a | No | n/a | Contextual (abstract) |
 | `buildora` | Buildora · archive only (no page); OG generated for future use | Material still life: brick, timber, cement, steel; "Early stage" tag | None | n/a | No | n/a | Contextual (abstract) |
 

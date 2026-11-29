@@ -1,5 +1,14 @@
 # QA Report
 
+## Smart Sandi mapping correction: 29 November 2026
+
+| Check | Result |
+|---|---|
+| `tsc --noEmit`, `next build` | Pass (17 static pages) |
+| Automated suite: 14 URLs × 8 widths (incl. `/work/hutch-sales-analytics/`, `/work/karadana-dashboard/`), 61 internal URLs, axe WCAG 2.2 AA, mobile menu, skip link | **0 failures** |
+| Search for "to be confirmed", "Supporting work", `/work/dashboards`, the old Smart Sandi entry | None found in site code or content |
+
+
 ## Product-reference update: 29 November 2026
 
 | Check | Result |

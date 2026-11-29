@@ -24,7 +24,8 @@ const PAGES = [
   "/work/aia-plus/",
   "/work/hemas-health/",
   "/work/hutch-app/",
-  "/work/dashboards/",
+  "/work/hutch-sales-analytics/",
+  "/work/karadana-dashboard/",
   "/work/reconnect/",
   "/this-page-does-not-exist/",
 ];

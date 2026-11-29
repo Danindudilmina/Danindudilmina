@@ -12,7 +12,8 @@
 /work/aia-plus            Case study
 /work/hemas-care          Case study
 /work/hutch-selfcare      Case study · short
-/work/dashboards          Case study · short (Hutch Sales Analytics + Karadana)
+/work/hutch-sales-analytics  Case study · short (public reference: HUTCH SMART SANDI)
+/work/karadana-dashboard     Case study · short
 /work/reconnect           Case study · short (only once artefacts exist)
 /about                    About
 /resume.pdf               Resume (static file)
@@ -126,7 +127,7 @@ Rows with no content are omitted, never filled with filler.
 | AIA+ | Standard | Journeys around goals (claims, service requests), responsive architecture, working inside a client DS, admin portal |
 | Hemas Care | Standard | Taking over a live product, Phase 2 scope, patient/admin consistency |
 | Hutch Selfcare | Short | Fragmentation observed, Super App proposal (status Proposed), CR delivery; separate My Airtel note |
-| Dashboards | Short | Two projects, information hierarchy, density decisions |
+| Hutch Sales Analytics · Karadana | Short (each) | Information hierarchy; data visualisation (Hutch); IA restructure (Karadana) |
 | Reconnect | Short | Research strategy, segmentation, MVP scope (once artefacts arrive) |
 
 ### Page footer (all case studies)

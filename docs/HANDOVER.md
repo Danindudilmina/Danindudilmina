@@ -52,8 +52,8 @@ Local URLs assume `npm run dev`. In production, replace `http://localhost:3000` 
 | 05 AIA+ Sri Lanka customer experience | http://localhost:3000/work/aia-plus/ | Complete (text-led; needs AIA permission for screens) |
 | 06 Hemas Health, Phase 2 | http://localhost:3000/work/hemas-health/ | Complete (text-led) |
 | 07 Hutch App: CRs & Super App proposal | http://localhost:3000/work/hutch-app/ | Complete (short) |
-| 08 Data-dense dashboards | http://localhost:3000/work/dashboards/ | Complete (short) |
-| 09 HUTCH SMART SANDI | No page (work index row with Play link) | Needs Danindu's contribution details |
+| 08 Hutch Sales Analytics Dashboard | http://localhost:3000/work/hutch-sales-analytics/ | Complete (short; public reference HUTCH SMART SANDI) |
+| 09 Karadana Tea Factory Dashboard | http://localhost:3000/work/karadana-dashboard/ | Complete (short) |
 | 10 Reconnect | http://localhost:3000/work/reconnect/ | Complete (short; awaiting research artefacts) |
 | 11 Buildora | No page (index row only) | Needs material before a page exists |
 | Resume PDF | http://localhost:3000/resume/Danindu-Dilmina-Leewanage-CV.pdf | Complete |

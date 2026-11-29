@@ -95,7 +95,7 @@ Date: 29 November 2026. Scope: every factual claim on the website, checked again
 | Super App labelled as proposal only | CV wording | ✓ |
 | Hutch trilingual app 2020; My Airtel; Dialog acquisition June 2024 and amalgamation Aug 2024 | PUB | ✓ (context box) |
 
-## 08 Dashboards
+## 08 Hutch Sales Analytics Dashboard · 09 Karadana Tea Factory Dashboard
 
 | Claim | Source | Status |
 |---|---|---|
@@ -126,6 +126,6 @@ Date: 29 November 2026. Scope: every factual claim on the website, checked again
 | My Airtel: self-care; 5M+ installs | Google Play | ✓ (context box) |
 | Hemas Health: Hemas Hospitals patient app; health records, appointments; 50K+ installs | Google Play | ✓ (context box) |
 | CV "Hemas Care" is Hemas Health | DD (mapping supplied) | ✓ (noted on page) |
-| HUTCH SMART SANDI retailer app features; 100K+ installs | Google Play | ✓ (public facts only) |
-| Danindu's contribution to Smart Sandi | none | **Not claimed** ("To be confirmed") |
+| HUTCH SMART SANDI is the public product reference for the Hutch Sales Analytics Dashboard; retail-network app, 100K+ installs | DD (mapping) + Google Play | ✓ |
+| Hutch Sales Analytics contribution: information hierarchy and data visualisation | CV + DD | ✓ (no features, screen counts or outcomes claimed) |
 | Message Hub artifact contents | inaccessible | **Not used** |

@@ -56,7 +56,7 @@ const capabilities = [
     id: "enterprise",
     title: "Enterprise & data-intensive UX",
     items: ["Enterprise applications and admin portals", "Dashboard design", "Data tables and data visualisation", "BA and PO collaboration on business requirements"],
-    used: [{ label: "Dashboards", href: "/work/dashboards/" }, { label: "AIA+", href: "/work/aia-plus/" }],
+    used: [{ label: "Hutch Sales Analytics", href: "/work/hutch-sales-analytics/" }, { label: "AIA+", href: "/work/aia-plus/" }],
   },
 ];
 

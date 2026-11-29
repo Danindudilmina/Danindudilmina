@@ -242,5 +242,7 @@ Following your direction that the CV is the authoritative source and that client
 | Hutch App | Hutch App | Google Play `com.omobio.etisalatone` | CV (Selfcare CRs, Super App proposal) |
 | My Airtel (CR, on Hutch App page) | My Airtel | Google Play `com.tsdc.selfcare` | CV (one CR) |
 | Hemas Health | Hemas Health (CV: "Hemas Care") | Google Play `com.hemashospitals.healthcare` | CV |
-| HUTCH SMART SANDI | HUTCH SMART SANDI | Google Play `com.hutch.retailer` | **None yet**: supporting entry only |
+| Hutch Sales Analytics Dashboard | Public reference: HUTCH SMART SANDI | Google Play `com.hutch.retailer` | CV (information hierarchy, data visualisation) + Danindu's mapping (29 Nov) |
 | Message Hub | Omobio internal product | Claude artifact (inaccessible) | CV + DD |
+
+- 29 Nov (later): the combined Dashboards page was split into `/work/hutch-sales-analytics/` (08) and `/work/karadana-dashboard/` (09). The separate Smart Sandi entry was removed.

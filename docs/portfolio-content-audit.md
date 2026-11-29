@@ -9,7 +9,7 @@ Date: 29 November 2026. Scope: every page, card, case study and cover, checked a
 | [AIA+ Sri Lanka, Google Play](https://play.google.com/store/apps/details?id=lk.com.aialife.aiaplus&hl=en) | Read | Official name "AIA+ Sri Lanka", AIA Insurance Lanka Limited, 10K+ installs. Pillars: policies, premium payments, claims, rewards (AIA Points challenges) |
 | [HOPP, reloadpay.hutch.lk](https://reloadpay.hutch.lk/en) | Read (HTML). The page renders client-side and was intermittently unavailable (200, then 502 or no response) | Page title "HOPP", meta description "Hutch Official Payment Page". Trilingual. Tabs: Reload / Pay Bill, Scratch Card, Loan; "Enter Number", login to pay bills; FAQ; transaction error messages |
 | [Hutch App, Google Play](https://play.google.com/store/apps/details?id=com.omobio.etisalatone&hl=en) | Read | Official name "Hutch App", Hutch Sri Lanka, 1M+ installs. Self-care: balances, usage, packs, My Plan, card reload and bill pay, multiple numbers, Cheer Points, instant loan, VAS, support chat, trilingual |
-| [HUTCH SMART SANDI, Google Play](https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en) | Read | Hutch Sri Lanka retailer app (Business), 100K+ installs: digital onboarding, number selection, reloads, e-cards, QR reloads, SIM replacement, performance dashboard. It is an Android app; no separate web portal was found or claimed |
+| [HUTCH SMART SANDI, Google Play](https://play.google.com/store/apps/details?id=com.hutch.retailer&hl=en) | Read | Hutch Sri Lanka retail-network app (Business), 100K+ installs. **Public product reference for the Hutch Sales Analytics Dashboard** (mapping confirmed by Danindu). Android app; no separate web portal claimed |
 | [Hemas Health, Google Play](https://play.google.com/store/apps/details?id=com.hemashospitals.healthcare&hl=en) | Read | Official name "Hemas Health", Hemas Hospitals, 50K+ installs: personal health records, appointments, services |
 | [My Airtel, Google Play](https://play.google.com/store/apps/details?id=com.tsdc.selfcare&hl=en) | Read | Official name "My Airtel", Airtel Lanka, 5M+ installs; support contact is a Dialog address |
 | [Message Hub artifact](https://claude.ai/artifact/8m6ZYgqno5DgktxF2PS5mq) | **Not accessible** | The artifact belongs to another organisation; the read returned nothing and needs an approval step that could not complete in this session. Its contents were **not** used or guessed |
@@ -25,11 +25,13 @@ Date: 29 November 2026. Scope: every page, card, case study and cover, checked a
 | 05 **AIA+ Sri Lanka** | Renamed to the official app name; Play listing added | |
 | 06 **Hemas Health** (was "Hemas Care") | Renamed; URL `/work/hemas-health/` | Danindu mapped the project to Hemas Health. The CV calls it "Hemas Care"; the page notes this |
 | 07 **Hutch App** change requests and Super App proposal, with My Airtel CR | Renamed from "Selfcare…"; URL `/work/hutch-app/`; both Play listings linked | Hutch App is the self-care product; the My Airtel CR stays a separate note on the same page (one CR does not justify its own case study) |
-| 08 Data-dense dashboards (Hutch Sales Analytics + Karadana) | Keep combined | Both are short CV items with the same core problem |
-| 09 **HUTCH SMART SANDI** | **Added as supporting work, no case study** | Supplied as a product reference but **not on the CV** and no contribution described. Shown with public product facts and "Contribution to be confirmed" |
+| 08 **Hutch Sales Analytics Dashboard** | Own short case study, `/work/hutch-sales-analytics/`; HUTCH SMART SANDI linked as its public product reference | Danindu confirmed the mapping. Contribution limited to information hierarchy and data visualisation |
+| 09 **Karadana Tea Factory Dashboard** | Own short case study, `/work/karadana-dashboard/` | Split from the former combined Dashboards page so each project has its own link and reference |
 | 10 Reconnect, 11 Buildora | Keep (independent) | Unchanged |
 
-Featured on the homepage (6): Message Hub, Multi-brand design system, Know the Room, HOPP, AIA+ Sri Lanka, Hemas Health.
+Featured on the homepage (6): Message Hub, Multi-brand design system, Know the Room, HOPP, AIA+ Sri Lanka, Hemas Health. Archive adds Hutch App, Hutch Sales Analytics Dashboard, Karadana Tea Factory Dashboard, Reconnect and Buildora.
+
+The three Hutch entries are kept distinct: **HOPP** (online reload and payment), **Hutch App** (customer self-care and the Super App proposal), **Hutch Sales Analytics Dashboard** (sales data hierarchy and visualisation; public reference HUTCH SMART SANDI).
 
 ## 3. Audit log
 
@@ -45,7 +47,7 @@ Featured on the homepage (6): Message Hub, Multi-brand design system, Know the R
 | 8 | Client cases lacked an explicit limitations statement | Add "Outcomes and limitations" | Added to HOPP, AIA+, Hemas Health, Hutch App | — | — |
 | 9 | Homepage did not name real products | Name them, with contribution language | Hero line: "Contributed to AIA+ Sri Lanka, the Hutch App, HOPP, Hemas Health and My Airtel, and own the UX of Omobio’s Message Hub" | CV + references | — |
 | 10 | Experience note used "Hemas Care" and no product names | Update | Now lists AIA+ Sri Lanka, Hutch (HOPP and the Hutch App), Hemas Health, My Airtel | — | — |
-| 11 | Smart Sandi missing | Add without inventing a role | Supporting entry, public facts, Play link, "Contribution to be confirmed" | Play listing | **Danindu's role on Smart Sandi** |
+| 11 | Smart Sandi was listed as separate supporting work with "Contribution to be confirmed" | Map it to the Hutch Sales Analytics Dashboard (Danindu, 29 Nov) | Separate entry and label removed; Play listing is the public reference on the Hutch Sales Analytics page; icon on its cover; context box states public screens are not Danindu's dashboard designs | Danindu's correction | Whether the dashboard served internal sales teams (CV wording) or the retailer-facing app (public reference); the site avoids naming the audience |
 | 12 | Covers did not show product identity | Add official product marks | AIA+, Hutch App, My Airtel, Hemas Health and Smart Sandi covers carry the official app icons from Google Play | Play listings | Icon use is nominative; client permission not verified |
 | 13 | Know the Room interview count (previous round) | Two simulated interviews | Already corrected site-wide; re-verified by search (no "12 interviews", "modelled" or P-numbers) | Danindu | Behance/Medium still say twelve modelled |
 | 14 | Message Hub component claims (previous round) | AIA structure as reference, colour and typography bindings migrated to Omobio tokens | Already implemented; re-verified no "from scratch" claim | Danindu | — |
@@ -53,7 +55,7 @@ Featured on the homepage (6): Message Hub, Multi-brand design system, Know the R
 
 ## 4. Case-study structure check
 
-| Section (brief) | Message Hub | Multi-brand | KTR | HOPP | AIA+ | Hemas Health | Hutch App | Dashboards |
+| Section (brief) | Message Hub | Multi-brand | KTR | HOPP | AIA+ | Hemas Health | Hutch App | Hutch Sales Analytics / Karadana |
 |---|---|---|---|---|---|---|---|---|
 | Overview + context | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Role + team (ledger) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -68,7 +70,7 @@ Sections without evidence are deliberately absent.
 
 ## 5. Claims that still need Danindu's evidence or confirmation
 
-1. **HUTCH SMART SANDI:** what you did, when, and whether it can be a case study.
+1. **Hutch Sales Analytics Dashboard:** your CV says it gave "internal sales teams" one place to track performance, while HUTCH SMART SANDI is retailer-facing. Confirm who the dashboard serves, and whether any screens, a screen count or the period can be shown.
 2. **Message Hub artifact:** what it is. Open it yourself or share its contents; it was not readable here.
 3. **AIA+:** your share of the 600+ screens versus the team's.
 4. **HOPP:** how the overload was diagnosed, whether the redesign shipped, and whether real before screens exist.
