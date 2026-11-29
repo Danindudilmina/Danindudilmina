@@ -45,7 +45,7 @@ Markets: Sri Lankan product companies and international/remote roles. Copy uses 
 | 1 | Enterprise complexity at scale | Message Hub (500+ screens, owned), AIA+ (600+ across app and admin) |
 | 2 | Information architecture first | Message Hub flow-first IA; Karadana IA restructure; Selfcare structure proposal |
 | 3 | Research-led, honestly labelled | Know the Room (method, synthesis, triage, validation plan, with evidence status shown) |
-| 4 | Design systems | AIA design-system adherence at scale; Know the Room reference system; **token migration project to be identified** |
+| 4 | Design systems | Multi-brand admin-portal design system (on hold); Message Hub token migration to Omobio tokens; AIA design-system adherence at scale; Know the Room reference system |
 | 5 | Design ↔ engineering | CS degree; React/Next.js/Flutter; the portfolio itself, built and documented in code |
 | 6 | AI-assisted workflow | Claude + Figma MCP, AI design-system audits; one concrete example needed |
 
@@ -55,18 +55,19 @@ Scored 1 to 5 (5 = strongest) on the brief's criteria. Evidence and visual score
 
 | Project | Significance | UX complexity | Evidence now | Visuals now | Research depth | Confidentiality risk (5 = low) | Role relevance | Decision |
 |---|---|---|---|---|---|---|---|---|
-| 01 Message Hub | 5 | 5 | 3 | 1 | 3 | 3 | 5 | **Featured #1 (flagship)** |
-| 08 Know the Room | 3 | 4 | 5 | 5 | 4 | 5 | 5 | **Featured #2** (labelled independent concept) |
-| 03 Hutch Online Payment | 4 | 4 | 3 | 1 | 2 | 2 | 5 | **Featured #3** |
-| 02 AIA+ CX | 5 | 4 | 2 | 1 | 2 | 1 | 4 | **Featured #4** |
-| 04 Hemas Care Phase 2 | 4 | 3 | 2 | 1 | 1 | 2 | 4 | **Featured #5** |
+| 01 Message Hub | 5 | 5 | 4 | 1 | 3 | 3 | 5 | **Featured #1 (flagship)**; now includes token migration |
+| 02 Multi-brand design system (admin portals) | 4 | 4 | 3 | 1 | 1 | 3 | 5 | **Featured #2** (status: on hold); added 29 Nov 2026 |
+| 03 Know the Room | 3 | 4 | 4 | 5 | 2 | 5 | 5 | **Featured #3** (independent concept; 2 simulated interviews) |
+| 04 Hutch Online Payment | 4 | 4 | 3 | 1 | 2 | 2 | 5 | **Featured #4** |
+| 05 AIA+ CX | 5 | 4 | 2 | 1 | 2 | 1 | 4 | **Featured #5** |
+| 06 Hemas Care Phase 2 | 4 | 3 | 2 | 1 | 1 | 2 | 4 | **Featured #6** |
 | 05 Hutch Selfcare / Super App | 3 | 4 | 2 | 1 | 1 | 2 | 4 | Work index, short case |
 | 06 + 07 Dashboards (Hutch Sales, Karadana) | 3 | 3 | 2 | 1 | 1 | 2 | 4 | Work index, **one combined page** "Data-dense dashboards" |
 | 09 Reconnect | 2 | 3 | 2 | 1 | 4? | 5 | 3 | Work index; page once artefacts arrive |
 | 10 Buildora | 1 | 2 | 1 | 1 | 1 | 5 | 2 | Work index row, **no page** until material exists |
 | Behance UI concepts (2023/24) | 1 | 1 | n/a | 4 | 0 | 5 | 1 | Single outbound "Earlier visual work" link |
 
-Why Know the Room sits at #2 although it is personal work: it is currently the **only** project where a reviewer can see your thinking end to end. Putting it second means a reviewer who opens two projects gets one enterprise case and one fully documented process. It will carry an "Independent concept" label on the card.
+Why Know the Room is featured although it is personal work: it is currently the **only** project where a reviewer can see your thinking end to end. Putting it second means a reviewer who opens two projects gets one enterprise case and one fully documented process. It will carry an "Independent concept" label on the card.
 
 Order can change once commercial assets arrive. If AIA visuals are approved, AIA+ moves to #2.
 

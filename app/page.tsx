@@ -29,12 +29,12 @@ const practices = [
   {
     index: "02.3",
     title: "Build systems engineers can use",
-    body: "Token-based design systems, accessible components and handoff that matches how front-end teams build.",
+    body: "Token-based and multi-brand design systems, accessible components and handoff that matches how front-end teams build.",
     evidence: [
-      { label: "AIA+", href: "/work/aia-plus/" },
-      { label: "About: engineering", href: "/about/#engineering" },
+      { label: "Multi-brand design system", href: "/work/multi-brand-design-system/" },
+      { label: "Message Hub tokens", href: "/work/message-hub/#design-system" },
     ],
-    tags: ["Design systems", "Accessibility", "Design-to-development"],
+    tags: ["Design systems", "Multi-brand theming", "Accessibility", "Design-to-development"],
   },
 ];
 
@@ -141,11 +141,11 @@ export default function Home() {
           <div>
             <IndexLabel index="01">Selected work</IndexLabel>
             <h2 id="work-heading" className="t-h1 mt-6 max-w-[16ch]">
-              Five projects, <span className="t-serif">ranked</span> by what they show.
+              Six projects, <span className="t-serif">ranked</span> by what they show.
             </h2>
           </div>
           <p className="max-w-[38ch] text-ink-2">
-            Enterprise client work first, plus one independent case study where every step of the process is public.
+            Enterprise work first, including a multi-brand design system, plus one independent concept where every step of the process is public.
           </p>
         </div>
 

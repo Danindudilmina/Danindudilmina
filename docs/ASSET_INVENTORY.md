@@ -13,16 +13,16 @@ Approval key:
 |---|---|---|---|---|---|---|---|
 | `public/resume/Danindu-Dilmina-Leewanage-CV.pdf` | Global | Resume PDF (149 KB) | Uploaded by you | Yes | Approved (owner): brief asks for the actual CV | Contains your phone numbers, as in the original | Header, footer, home, about |
 | `assets-src/portrait/portrait.png` → `public/images/portrait/*` | Global | Portrait 600×600 | Extracted from the CV PDF | Yes | Approved (owner) | No | About page |
-| `assets-src/know-the-room/ktr-01…21` → `public/images/know-the-room/*` (15 images) | Know the Room | Case-study modules: teardown, diagrams, findings, personas, triage, hi-fi iOS concept screens, metrics | Your published Behance project (CDN originals, 2768 px or 1400 px) | Yes, your work. Concept mockups are labelled as independent, rebuilt from measured iOS screens | Approved (owner) | Non-affiliation notice on the card, the page header and the OG image | Home card, case study |
+| `assets-src/know-the-room/*` → `public/images/know-the-room/*` (10 images: `ktr-cover` (cropped), `ktr-04`, `ktr-mental-model` (cropped), `ktr-11`, `ktr-13`–`ktr-16`, `ktr-18`, `ktr-20`) | Know the Room | Case-study modules: teardown, mental-model figure, triage, hi-fi iOS concept screens, before/after, metrics. **29 Nov 2026:** removed ktr-06, ktr-08, ktr-09 and ktr-21, and cropped two others, because they carried outdated "12 modelled interviews" wording (see `CONTENT_CORRECTIONS.md`) | Your published Behance project (CDN originals, 2768 px or 1400 px) | Yes, your work. Concept mockups are labelled as independent, rebuilt from measured iOS screens | Approved (owner) | Non-affiliation notice on the card, the page header and the OG image | Home card, case study |
 | `public/logos/aia.svg` | AIA+ | Logo (wordmark) | Wikimedia Commons, "AIA wordmark logo.svg", marked public domain (text logo) | Official mark | Public, attributed | Shown monochrome | Home row, case header |
 | `public/logos/hutch.png` | Hutch payments, Selfcare | Logo (2019) | Wikimedia Commons, "HUTCH logo 2019.png", marked public domain | Official mark | Public, attributed | Monochrome | Home row, case header |
-| `public/logos/omobio.png` | Message Hub | Logo | omobio.net footer logo | Official mark | Public, attributed. You are an Omobio employee; confirm internal policy | Monochrome; low-res (167×39) | Home row, case header |
+| `public/logos/omobio.png` | Message Hub, Multi-brand design system | Logo | omobio.net footer logo | Official mark | Public, attributed. You are an Omobio employee; confirm internal policy | Monochrome; low-res (167×39) | Home row, case header |
 | `public/og/default.png`, `public/og/know-the-room.png` | Global | Social share images | Generated from site fonts and tokens (`scripts/og-images.mjs`) | Typographic, no product imagery | Approved (owner) | No | Meta tags |
 | `public/favicon.svg` | Global | Favicon | Designed for the site | Yes | n/a | No | All pages |
 
 ## Diagrams (not image assets)
 
-Seven HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from facts on the CV** and captioned as such. They are explanatory drawings, never product screens:
+Nine HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from facts on the CV** and captioned as such. They are explanatory drawings, never product screens:
 
 | Diagram | Based on |
 |---|---|
@@ -33,6 +33,8 @@ Seven HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from fac
 | Selfcare structure | CV: conflicting CRs fragmenting the interface; Super App proposal (labelled as proposed) |
 | Dashboard hierarchy | CV: "information hierarchy", "most important data first" |
 | Reconnect process | CV: 13 interviews (urban, regional, rural), personas, journey maps, insights, 8-module MVP, phased rollout |
+| Message Hub token migration | DD: AIA component structure → adapted → colour and typography bindings to Omobio tokens → Omobio foundation |
+| Multi-brand architecture | DD: six portals (all marked paused) → brand tokens → shared foundation; captioned as direction, not implementation |
 
 ## Missing assets
 
@@ -49,7 +51,7 @@ Seven HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from fac
 | Airtel logo | Selfcare | Low | Wikimedia rate limit (HTTP 429) during the build |
 | Hemas logo | Hemas Care | Low | hemas.com returned 502 / unreachable during the build |
 | SVG Omobio logo | Message Hub | Low | Only a small raster is public |
-| Know the Room original exports at 2× | Know the Room | Low | Behance served most modules at 1400 px only |
+| Know the Room original exports at 2×, updated to the corrected research wording | Know the Room | Medium | Behance served most modules at 1400 px only; findings/personas modules need re-exporting without "12 modelled" wording before they can return |
 
 ## How to add a real asset later
 
@@ -57,3 +59,5 @@ Seven HTML/CSS diagrams in `components/Diagrams.tsx`, each built **only from fac
 2. Run `npm run images`.
 3. Add a `figure` block to the project in `content/projects.ts` with `image: "message-hub/ia-overview"`, alt text and a caption that states what is redacted.
 4. Update this table.
+
+| Any portal screens or design-system artefacts (component inventory, token structure) | Multi-brand design system | Medium | Initiative on hold; nothing supplied. Shown only if genuine and approved |

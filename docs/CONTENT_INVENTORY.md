@@ -38,6 +38,8 @@ The single source of truth for every claim the website may make.
 | Product | SMS hubbing platform | CV |
 | Industry | Enterprise telecommunications (A2P/P2P messaging interconnect) | CV (industry); domain wording to confirm `ASK` |
 | Role | Owned the UX | CV |
+| Design-system evolution | Initial component structure based on the one known from AIA; adapted to the Message Hub Admin Portal; colour and typography bindings migrated to Omobio design tokens; more consistent Omobio-specific foundation | Danindu, 29 Nov 2026 (not on CV) |
+| Not claimed | New component architecture from scratch; token names; component counts; migration metrics | `X` |
 | Period | Aug 2024 to ? | Role dates only; project dates `ASK` |
 | Scale | 500+ screens | CV |
 | Collaborators | Business Analysts, Product Owners | CV |
@@ -124,16 +126,16 @@ The single source of truth for every claim the website may make.
 | Type | Independent concept redesign | BH |
 | Published | Behance 7 Nov 2026; Medium article | BH |
 | Role | UX research, product thinking, interaction and UI design | BH |
-| Methods | Heuristic teardown, secondary research (peer-reviewed incl. Rashidi, Camp & Vaniea, NDSS 2017; WABetaInfo; BornCity; consumer guides), **12 modelled interview transcripts**, coding memo, synthesis | BH |
+| Methods | Heuristic teardown, secondary research (peer-reviewed incl. Rashidi, Camp & Vaniea, NDSS 2017; WABetaInfo; BornCity; consumer guides), **2 simulated interviews** (corrected by Danindu, 29 Nov 2026; Behance/Medium still say 12 modelled), synthesis | Danindu (overrides BH) |
 | Core insight | People think in circles; the app hands them a phone book | BH |
-| Findings | 5 ranked findings + core insight; counts refer to the modelled set | BH |
-| Personas | 4 behaviour-based personas (Curator, Broadcaster, Withdrawer, Unaware) | BH |
+| Findings | Presented as 5 **hypotheses** + core insight, no counts | Rewritten after correction |
+| Personas | 4 behaviour-based **proto-personas** (hypotheses, not composites of real participants) | Rewritten after correction |
 | Principles | 5 design rules | BH |
 | Triage | 12 ideas → 6 built, 3 merged, 1 deferred, 2 already exist | BH |
 | Features | Lists from chat groups, Privacy-First mode for new contacts, 10-minute audience change window, viewers grouped by list, first-post prompt; guardrail: silent exclusion preserved | BH |
 | Validation | Not tested. 5-step plan: real interviews, survey, concept test, usability test, 8 to 12 week live test | BH |
-| Quotes | All quotes are from modelled participants and must carry a "Modelled" label | BH |
-| "Conducted 12 discovery interviews" | | `X` unless you confirm real interviews also took place |
+| Quotes | **None used.** Participant-numbered quotes (P1–P12) are incompatible with two simulated interviews and were removed | Correction |
+| "Conducted 12 discovery interviews" (CV) | | `X`: never claimed. CV should be corrected |
 | Non-affiliation notice | Required on every page showing WhatsApp UI | BH |
 
 ### 09 · Reconnect
@@ -184,9 +186,9 @@ Following your direction that the CV is the authoritative source and that client
 
 | Decision | Detail |
 |---|---|
-| All seven commercial projects are represented | Five featured (Message Hub, Hutch payments, AIA+, Hemas Care, plus Know the Room as independent), plus Hutch Selfcare and a combined Dashboards page. None are excluded for lack of screenshots. |
+| All commercial projects are represented | Six featured (Message Hub, Multi-brand design system, Know the Room as independent, Hutch payments, AIA+, Hemas Care), plus Hutch Selfcare and a combined Dashboards page. None are excluded for lack of screenshots. |
 | Contribution vs public context | Every client case study has a dashed "Public context" box with sources. It states that it is context, not project work. All "I did" statements come from CV wording. |
-| Know the Room interviews | Verified against your Medium original and Behance: the 12 interviews are **modelled** (simulated transcripts grounded in published research), and the concept is untested. The site says this in the TL;DR, in a dedicated "A note on the research" section, and with a "Modelled participant" tag on every quote. Your CV says "Conducted 12 discovery interviews"; consider rewording it to match. |
+| Know the Room interviews | **Corrected 29 Nov 2026:** the research included **two simulated interviews** (Danindu). Published Behance/Medium versions say twelve modelled interviews and must be updated by Danindu. The concept is untested. The site states the method in the TL;DR and in a "Research method, stated plainly" section; no participant quotes or counts are used. Your CV says "Conducted 12 discovery interviews"; consider rewording it to match. |
 | Reconnect interviews | Shown as "13 user interviews" per the CV (authoritative). Not independently verified. |
 | Statuses | Only evidence-backed statuses are shown: Usability-tested (Message Hub), Extends a live product (Hemas), CRs delivered · Super App proposed (Selfcare), Concept · not yet user-tested (KTR), In progress (Reconnect), Early stage (Buildora). No "Shipped" claims anywhere. |
 | Dates | Project dates for Omobio client work show the CV role period ("2024 – Present"); Karadana shows 2024 (trainee period). |
@@ -209,3 +211,24 @@ Following your direction that the CV is the authoritative source and that client
 | My Airtel app; Dialog completed acquisition of Airtel Lanka (June 2024) and amalgamation (Aug 2024) | airtel.lk; dialog.lk |
 | Hemas Holdings: diversified group with healthcare as a core business | hemas.com; Wikipedia |
 | Hemas Care product, Karadana factory | **No public information found; none used** |
+
+---
+
+## Additions (29 November 2026)
+
+### 02 · One design system, six admin portals (new case study)
+
+| Field | Value | Source |
+|---|---|---|
+| Initiative | Shared design system for Omobio project admin portals | Danindu, 29 Nov 2026 |
+| Portals | Hutch, AIA, Hemas, Airtel, SOR, Message Hub admin portals | Danindu |
+| Objective | Reusable foundation supporting multiple brands and their admin portal experiences | Danindu |
+| My work | Design-system direction; relationship between shared components, brand-specific visual identities and consistent interaction patterns | Danindu |
+| Status | **On hold / currently paused.** Not completed, implemented or deployed | Danindu |
+| Shown on site | Context, strategy, shared foundation vs brand tokens, consistency goals, status | Site |
+| Not claimed | Any portal migrated; implementation results; token names; component counts; what "SOR" stands for | `X` |
+| Assets | None (text + direction diagram only) | |
+
+### Featured order (homepage)
+
+01 Message Hub · 02 Multi-brand design system · 03 Know the Room · 04 Hutch payments · 05 AIA+ · 06 Hemas Care. Work index adds 07 Hutch Selfcare, 08 Dashboards, 09 Reconnect, 10 Buildora.

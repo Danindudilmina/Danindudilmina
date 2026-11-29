@@ -5,7 +5,7 @@ export type Block =
   | { type: "list"; items: string[] }
   | { type: "figure"; image: string; alt: string; caption?: string; wide?: boolean }
   | { type: "diagram"; id: DiagramId; caption: string; alt: string }
-  | { type: "quote"; text: string; by: string; modelled?: boolean }
+  | { type: "quote"; text: string; by: string; simulated?: boolean }
   | { type: "context"; title?: string; body: string[]; sources: Source[] }
   | { type: "note"; title: string; body: string }
   | { type: "cards"; items: { kicker?: string; title: string; body: string }[]; columns?: 2 | 3 }
@@ -26,7 +26,9 @@ export type DiagramId =
   | "hemas-phase"
   | "selfcare-structure"
   | "dashboard-hierarchy"
-  | "reconnect-funnel";
+  | "reconnect-funnel"
+  | "message-hub-tokens"
+  | "multibrand-architecture";
 
 export type LedgerKey =
   | "designed"

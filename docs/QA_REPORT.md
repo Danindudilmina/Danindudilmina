@@ -1,5 +1,25 @@
 # QA Report
 
+## Latest run: 29 November 2026 (after content corrections and the new multi-brand case study)
+
+| Check | Result |
+|---|---|
+| Automated suite (`scripts/qa.mjs`): 13 URLs × 8 widths (375–1920), HTTP status, overflow, console errors, images, one `h1`, reveals; 30 internal links and assets; axe WCAG 2.2 AA at 390 and 1440; mobile menu keyboard flow; skip link | **0 failures** |
+| Stale-wording search across `app/`, `components/`, `content/` for "modelled", "twelve/12 interviews", "of 12", "P# ·" | None found (only "12 solution ideas" and "8 to 12 interviews with real people" in the validation plan, both correct) |
+
+Lighthouse 12.8.2 behind a gzip static server:
+
+| Page | Mobile perf | Mobile LCP | Desktop perf | Desktop LCP | A11y / BP / SEO | CLS |
+|---|---|---|---|---|---|---|
+| `/` | 94 | 2.9 s | 100 | 0.6 s | 100 / 100 / 100 | 0 |
+| `/work/multi-brand-design-system/` | 97 | 2.5 s | 100 | 0.5 s | 100 / 100 / 100 | 0 |
+| `/work/message-hub/` | 96 | 2.7 s | 100 | 0.6 s | 100 / 100 / 100 | 0 |
+| `/work/know-the-room/` | 94 | 2.9 s | 100 | 0.6 s | 100 / 100 / 100 | 0 |
+
+The sections below record the first QA cycle (28 November 2026).
+
+---
+
 Date: 28 November 2026. Build: Next.js 16.4.6 static export (`out/`).
 Every result below was produced by a command that actually ran. Nothing is reported as passed without being executed.
 

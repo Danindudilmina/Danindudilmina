@@ -14,5 +14,5 @@ npm ci
 npm run dev
 ```
 
-Build, deployment and QA instructions: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) · Strategy and research: [`docs/`](docs/)
+Handover: [`docs/HANDOVER.md`](docs/HANDOVER.md) · Deployment: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) · Strategy and research: [`docs/`](docs/)
 </details>

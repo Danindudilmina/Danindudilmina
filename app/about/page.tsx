@@ -172,6 +172,17 @@ export default function AboutPage() {
             </p>
             <ul className="reveal">
               <li>
+                <strong>Multi-brand admin portals (on hold):</strong> contributing to the design-system direction for one shared
+                foundation across six admin portals (Hutch, AIA, Hemas, Airtel, SOR and Message Hub), with brand identity
+                carried by tokens.{" "}
+                <Link href="/work/multi-brand-design-system/" className="link text-ink">Case study</Link>
+              </li>
+              <li>
+                <strong>Token migration on Message Hub:</strong> started from the component structure known from AIA,
+                adapted it to the admin portal, then migrated colour and typography bindings to Omobio’s own design tokens.{" "}
+                <Link href="/work/message-hub/#design-system" className="link text-ink">How it worked</Link>
+              </li>
+              <li>
                 <strong>Working inside a client system at scale:</strong> 600+ AIA+ screens designed within AIA’s design system.
               </li>
               <li>

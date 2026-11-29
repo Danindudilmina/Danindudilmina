@@ -1,17 +1,26 @@
+import Link from "next/link";
 import type { Block, Project } from "@/content/types";
 import { ledgerLabels, type LedgerKey } from "@/content/types";
 import { Diagram } from "./Diagrams";
 import { ArrowUpRight, Img } from "./ui";
 import type { ReactNode } from "react";
 
-/** Minimal inline formatting: **bold** only. */
+/** Minimal inline formatting: **bold** and [internal links](/path/). */
 function Inline({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   return (
     <>
-      {parts.map((p, i) =>
-        p.startsWith("**") && p.endsWith("**") ? <strong key={i}>{p.slice(2, -2)}</strong> : <span key={i}>{p}</span>,
-      )}
+      {parts.map((p, i) => {
+        if (p.startsWith("**") && p.endsWith("**")) return <strong key={i}>{p.slice(2, -2)}</strong>;
+        const link = p.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (link)
+          return (
+            <Link key={i} href={link[2]} className="link text-ink">
+              {link[1]}
+            </Link>
+          );
+        return <span key={i}>{p}</span>;
+      })}
     </>
   );
 }
@@ -53,8 +62,8 @@ export function RenderBlock({ block }: { block: Block }): ReactNode {
           </blockquote>
           <figcaption className="t-mono mt-4 flex flex-wrap items-center gap-3 text-ink-3">
             {block.by}
-            {block.modelled && (
-              <span className="border border-ink-3/50 px-1.5 py-0.5 text-ink-2">Modelled participant</span>
+            {block.simulated && (
+              <span className="border border-ink-3/50 px-1.5 py-0.5 text-ink-2">Simulated interview, not a real participant</span>
             )}
           </figcaption>
         </figure>

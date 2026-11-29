@@ -248,6 +248,57 @@ function ReconnectFunnel() {
   );
 }
 
+function MessageHubTokens() {
+  return (
+    <div className="grid items-stretch gap-3 lg:grid-cols-[1fr_auto_1fr_auto_1.2fr_auto_1fr]">
+      <Node muted kicker="Reference">Component structure known from AIA</Node>
+      <Arrow vertical className="lg:hidden" />
+      <Arrow className="hidden lg:flex" />
+      <Node kicker="Adapt">Fitted to Message Hub Admin Portal requirements</Node>
+      <Arrow vertical className="lg:hidden" />
+      <Arrow className="hidden lg:flex" />
+      <div className="flex flex-col gap-2">
+        <Node kicker="Migrate">Colour bindings → Omobio tokens</Node>
+        <Node kicker="Migrate">Typography bindings → Omobio tokens</Node>
+      </div>
+      <Arrow vertical className="lg:hidden" />
+      <Arrow className="hidden lg:flex" />
+      <Node strong kicker="Result">Omobio-specific visual foundation</Node>
+    </div>
+  );
+}
+
+function MultibrandArchitecture() {
+  const portals = ["Hutch", "AIA", "Hemas", "Airtel", "SOR", "Message Hub"];
+  return (
+    <div className="flex flex-col gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="t-mono text-ink-3">Admin portals</p>
+        <p className="t-mono flex items-center gap-2 text-ink-2">
+          <span aria-hidden="true" className="inline-block h-2.5 w-2.5 border border-ink-2" />
+          Initiative on hold
+        </p>
+      </div>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+        {portals.map((p) => (
+          <div key={p} className="border border-dashed border-ink/60 bg-paper px-3 py-3">
+            <p className="text-[15px] font-medium leading-tight">{p}</p>
+            <p className="t-mono mt-1 text-ink-3">Paused</p>
+          </div>
+        ))}
+      </div>
+      <Arrow vertical />
+      <Node kicker="Brand themes · design tokens">
+        Each brand supplies its own colour and typography values
+      </Node>
+      <Arrow vertical />
+      <Node strong kicker="Shared foundation">
+        Components · interaction patterns · states · accessibility
+      </Node>
+    </div>
+  );
+}
+
 const registry: Record<DiagramId, () => ReactNode> = {
   "message-hub-domain": MessageHubDomain,
   "aia-journeys": AiaJourneys,
@@ -256,6 +307,8 @@ const registry: Record<DiagramId, () => ReactNode> = {
   "selfcare-structure": SelfcareStructure,
   "dashboard-hierarchy": DashboardHierarchy,
   "reconnect-funnel": ReconnectFunnel,
+  "message-hub-tokens": MessageHubTokens,
+  "multibrand-architecture": MultibrandArchitecture,
 };
 
 export function Diagram({ id, caption, alt }: { id: DiagramId; caption: string; alt: string }) {

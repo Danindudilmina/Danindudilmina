@@ -18,6 +18,7 @@ const PAGES = [
   "/work/",
   "/about/",
   "/work/message-hub/",
+  "/work/multi-brand-design-system/",
   "/work/know-the-room/",
   "/work/hutch-payments/",
   "/work/aia-plus/",

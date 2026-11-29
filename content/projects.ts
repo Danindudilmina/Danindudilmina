@@ -22,7 +22,7 @@ export const projects: Project[] = [
     logo: { src: "/logos/omobio.png", alt: "Omobio", height: 18 },
     kind: "client",
     industry: "Enterprise telecommunications",
-    type: "Enterprise SaaS · SMS hubbing platform",
+    type: "Enterprise SaaS · SMS hubbing platform · Admin portal",
     period: ROLE_PERIOD,
     year: "2024–",
     status: "Usability-tested",
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     scopeFigure: "500+",
     scopeLabel: "screens",
     summary:
-      "Owning the UX of Omobio’s in-house SMS hubbing platform: mapping operator workflows across carriers, accounts, agreements, products and SMPP/HTTP channels into one flow-first information architecture.",
+      "Owning the UX of Omobio’s in-house SMS hubbing platform: mapping operator workflows across carriers, accounts, agreements, products and SMPP/HTTP channels into one flow-first information architecture, and moving the admin portal onto Omobio’s own design tokens.",
     problem:
       "Operators work across carriers, agreements, products and technical channels that depend on each other. The structure had to let them finish a task end to end.",
     coverTerms: ["Carriers", "Accounts", "Agreements", "Products", "SMPP / HTTP"],
@@ -42,12 +42,13 @@ export const projects: Project[] = [
       problem:
         "A messaging platform where one piece of operational work crosses several connected business and technical objects.",
       did:
-        "Owned the UX. Worked with Business Analysts and Product Owners to map operator workflows, then built a flow-first information architecture across 500+ screens.",
+        "Owned the UX. Worked with Business Analysts and Product Owners to map operator workflows and built a flow-first information architecture across 500+ screens. Started the admin portal from the component structure known from AIA, adapted it, then migrated colour and typography bindings to Omobio’s own design tokens.",
       result: "Validated through usability testing so operators can complete tasks end to end.",
     },
     ledger: {
       designed:
-        "UX ownership of the platform: workflow mapping, information architecture and interaction design across 500+ screens.",
+        "UX ownership of the platform: workflow mapping, information architecture and interaction design across 500+ screens; adapting the starting component structure; migrating colour and typography bindings to Omobio’s design tokens.",
+      client: "Message Hub is Omobio’s own product; there is no external client. The starting component structure came from the team’s earlier AIA work.",
       team: "Business Analysts and Product Owners brought requirements and operator workflow knowledge.",
       validated: "Usability testing with the flow-first structure.",
       confidential: "Screens, data, partner details and test findings are internal to Omobio.",
@@ -156,6 +157,59 @@ export const projects: Project[] = [
         ],
       },
       {
+        id: "design-system",
+        title: "From a familiar structure to Omobio’s own foundation",
+        accent: "own foundation",
+        blocks: [
+          {
+            type: "p",
+            text: "The work went beyond screens and information architecture. The admin portal’s components did not start from a blank library: the initial component structure was based on the one we already knew from AIA. Once that structure was in place, I moved the product onto Omobio’s own visual foundation.",
+          },
+          {
+            type: "steps",
+            items: [
+              { title: "Start from a known structure", body: "Use the component structure established in the AIA work as the initial reference." },
+              { title: "Adapt it", body: "Fit that structure to the Message Hub Admin Portal’s own requirements." },
+              { title: "Migrate colour", body: "Rebind every colour to Omobio’s own design tokens." },
+              { title: "Migrate typography", body: "Rebind typography to Omobio’s own design tokens." },
+              { title: "Consistent foundation", body: "Arrive at a more consistent, Omobio-specific visual foundation." },
+            ],
+          },
+          {
+            type: "diagram",
+            id: "message-hub-tokens",
+            alt: "Diagram: a component structure taken from the AIA work is adapted for the Message Hub Admin Portal. Its colour and typography bindings are then migrated to Omobio design tokens, producing an Omobio-specific visual foundation.",
+            caption:
+              "Diagram: the sequence of the design-system work as I carried it out. No token names or counts are shown; this was a migration, not a new component architecture built from scratch.",
+          },
+          {
+            type: "cards",
+            columns: 3,
+            items: [
+              {
+                kicker: "Reuse",
+                title: "Why start from AIA’s structure",
+                body: "A familiar, working component structure meant effort could go into the hard part of Message Hub, the operator flows and information architecture, instead of re-deciding how basic components are built.",
+              },
+              {
+                kicker: "Migrate",
+                title: "Why rebind to Omobio tokens",
+                body: "Keeping the structure but pointing colour and typography at Omobio’s own tokens makes Message Hub look and feel like an Omobio product, not a product dressed in another brand’s foundation.",
+              },
+              {
+                kicker: "Consistency",
+                title: "Why bindings matter",
+                body: "When components reference tokens instead of fixed values, visual consistency is maintained by the system, and a change to the foundation reaches every screen that uses it.",
+              },
+            ],
+          },
+          {
+            type: "p",
+            text: "The same principle, shared component structure with brand identity carried by tokens, underlies the [multi-brand admin portal initiative](/work/multi-brand-design-system/), which is currently on hold.",
+          },
+        ],
+      },
+      {
         id: "validation",
         title: "Validated with usability testing",
         accent: "usability",
@@ -177,6 +231,7 @@ export const projects: Project[] = [
               "Ownership of UX on a large, technical B2B product.",
               "Turning domain complexity into a navigable structure with BAs and POs.",
               "Using usability testing to validate information architecture, not only visuals.",
+              "Design-system thinking in practice: reusing a familiar structure, then migrating it to the product’s own tokens.",
             ],
           },
         ],
@@ -186,8 +241,169 @@ export const projects: Project[] = [
 
   /* ------------------------------------------------------------------ */
   {
-    slug: "know-the-room",
+    slug: "multi-brand-design-system",
     index: "02",
+    title: "One design system, six admin portals",
+    client: "Omobio",
+    logo: { src: "/logos/omobio.png", alt: "Omobio", height: 18 },
+    kind: "client",
+    industry: "Enterprise admin portals · Multi-brand",
+    type: "Shared design system · Multi-brand theming",
+    period: "Ongoing · currently on hold",
+    year: "Ongoing",
+    status: "On hold",
+    role: "Design-system direction",
+    scope: "6 brands · 6 admin portals",
+    scopeFigure: "6",
+    scopeLabel: "admin portals · one foundation",
+    summary:
+      "An Omobio initiative, currently on hold, to give six admin portals (Hutch, AIA, Hemas, Airtel, SOR and Message Hub) one reusable design-system foundation, with each brand’s identity applied through design tokens rather than separate component sets.",
+    problem:
+      "Six admin portals serve different brands but are built from the same kinds of parts. Designing each one separately means solving the same problems six times, six slightly different ways.",
+    coverTerms: ["Shared components", "Brand themes", "Design tokens"],
+    featured: 2,
+    hasPage: true,
+    readingTime: "4 min read",
+    tldr: {
+      problem:
+        "Several client admin portals, each with its own brand, and no shared foundation between them.",
+      did:
+        "Working on the design-system direction: how shared components, brand-specific visual identities and consistent interaction patterns relate across six portals.",
+      result:
+        "On hold. The initiative is paused and is not presented as implemented. The closest completed work is the Message Hub token migration.",
+    },
+    ledger: {
+      designed:
+        "Design-system direction: the relationship between shared components, brand-specific visual identities and consistent interaction patterns across the six portals.",
+      team: "Part of a wider Omobio initiative. Roles beyond my own contribution are not described here.",
+      implemented:
+        "Not claimed. The initiative is on hold, and no portal is presented as migrated to the shared system.",
+      confidential: "Portal screens, client brand specifications and internal planning.",
+    },
+    sections: [
+      {
+        id: "context",
+        title: "Six portals, one kind of work",
+        accent: "one kind",
+        blocks: [
+          {
+            type: "p",
+            text: "At Omobio I design for several clients whose products include an admin portal: the operational side of a product, used by staff rather than end customers. The initiative covers six of them:",
+          },
+          {
+            type: "cards",
+            columns: 3,
+            items: [
+              { kicker: "Telecom", title: "Hutch Admin Portal", body: "Telecommunications operator." },
+              { kicker: "Insurance", title: "AIA Admin Portal", body: "Admin side of the AIA+ experience (100+ screens on my CV)." },
+              { kicker: "Healthcare", title: "Hemas Admin Portal", body: "Admin side of Hemas Care, which I extended in Phase 2." },
+              { kicker: "Telecom", title: "Airtel Admin Portal", body: "Telecommunications operator." },
+              { kicker: "Portal", title: "SOR Admin Portal", body: "Included in the initiative. Product details are not described here." },
+              { kicker: "Omobio product", title: "Message Hub Admin Portal", body: "Omobio’s SMS hubbing platform, where I own the UX." },
+            ],
+          },
+          {
+            type: "p",
+            text: "The brands differ, but admin portals tend to be built from the same kinds of parts: tables of records, forms, filters, detail views and the states each can be in. That overlap is what makes a shared foundation worth pursuing.",
+          },
+        ],
+      },
+      {
+        id: "strategy",
+        title: "Shared foundation, brand-specific surface",
+        accent: "brand-specific",
+        blocks: [
+          {
+            type: "p",
+            text: "The direction separates what should be identical across portals from what should belong to each brand.",
+          },
+          {
+            type: "diagram",
+            id: "multibrand-architecture",
+            alt: "Three-layer diagram. Bottom: a shared foundation of components and interaction patterns. Middle: brand themes expressed as design tokens for colour and typography. Top: six admin portals, Hutch, AIA, Hemas, Airtel, SOR and Message Hub, each marked as paused.",
+            caption:
+              "Diagram: the intended structure of the system. It shows direction, not an implemented architecture; the initiative is on hold.",
+          },
+          {
+            type: "cards",
+            columns: 2,
+            items: [
+              {
+                kicker: "Shared",
+                title: "Components and interaction patterns",
+                body: "Structure, behaviour, states and accessibility. A table, a form or an empty state should work the same way in every portal.",
+              },
+              {
+                kicker: "Per brand",
+                title: "Visual identity through tokens",
+                body: "Colour and typography come from each brand’s tokens, so the same component looks like Hutch in one portal and AIA in another.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "tokens",
+        title: "Why tokens are the hinge",
+        accent: "hinge",
+        blocks: [
+          {
+            type: "p",
+            text: "A multi-brand system only works if components never hard-code a brand. Each component binds to tokens, and each brand supplies the values. Changing brand then changes token values, not components.",
+          },
+          {
+            type: "p",
+            text: "This is the same move I made on Message Hub, where the component structure stayed and its colour and typography bindings were migrated to Omobio’s own design tokens. That migration is real, completed work and the clearest evidence for this approach. It was done for Message Hub itself, not as part of a finished multi-brand rollout.",
+          },
+          {
+            type: "note",
+            title: "What is not claimed",
+            body: "No token names, component counts or migration figures are published, and none of the six portals is presented as migrated to the shared system.",
+          },
+        ],
+      },
+      {
+        id: "consistency",
+        title: "Consistency people can feel",
+        accent: "feel",
+        blocks: [
+          {
+            type: "p",
+            text: "The goal of the direction is consistency where it matters to the people using and building these portals:",
+          },
+          {
+            type: "list",
+            items: [
+              "Admin users get the same interaction patterns for the same tasks, whichever brand’s portal they work in.",
+              "Designers solve a pattern once and apply it across brands, instead of re-solving it per portal.",
+              "Developers build against one set of components, with brand differences isolated in tokens.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "status",
+        title: "Current status: on hold",
+        accent: "on hold",
+        blocks: [
+          {
+            type: "note",
+            title: "Status",
+            body: "The initiative is ongoing but currently paused. It is not completed, fully implemented or deployed. This page describes the strategy and my role in it, not results.",
+          },
+          {
+            type: "p",
+            text: "When it resumes, sensible next steps would be to agree the shared component set, define the token structure every brand must supply, and pilot it on one portal before extending it to the others.",
+          },
+        ],
+      },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "know-the-room",
+    index: "03",
     title: "Know the Room",
     client: "Independent concept",
     kind: "independent",
@@ -197,23 +413,23 @@ export const projects: Project[] = [
     year: "2026",
     status: "Concept · not yet user-tested",
     role: "UX research, product thinking, interaction & UI design",
-    scope: "End-to-end case study",
+    scope: "End-to-end concept case study",
     scopeFigure: "12 → 6",
-    scopeLabel: "ideas triaged",
+    scopeLabel: "solution ideas triaged",
     summary:
       "A concept redesign of WhatsApp Status privacy, so the people who see your post are the people you meant, today and after your contact list keeps growing.",
     problem:
       "WhatsApp lets you choose who sees your Status, but the audience is built by ticking names from hundreds of contacts and goes out of date every time you save someone new.",
-    cover: "know-the-room/ktr-01",
+    cover: "know-the-room/ktr-cover",
     coverTerms: ["Lists", "Privacy-First", "10-minute window"],
-    featured: 2,
+    featured: 3,
     hasPage: true,
-    readingTime: "8 min read",
+    readingTime: "7 min read",
     disclaimer:
       "Independent concept work. Not affiliated with, or endorsed by, WhatsApp or Meta. Mockups are rebuilt from measured iOS screens for illustration.",
     external: [
       {
-        label: "Full case study on Behance",
+        label: "Original presentation on Behance",
         href: "https://www.behance.net/gallery/258171689/Know-the-Room-WhatsApp-Status-Privacy-UX-Case-Study",
       },
       {
@@ -223,29 +439,50 @@ export const projects: Project[] = [
     ],
     tldr: {
       problem:
-        "The control exists, but using it costs more than the post is worth. Many people respond by posting less.",
+        "The control exists, but using it costs more than the post is worth. The likely response is to post less.",
       did:
-        "Heuristic teardown, cited secondary research and 12 modelled interview transcripts; synthesis into findings, personas and principles; 12 ideas triaged to 6; high-fidelity iOS concept.",
+        "Heuristic teardown, cited secondary research and two simulated interviews; synthesis into hypotheses, proto-personas and design principles; 12 solution ideas triaged to 6; high-fidelity iOS concept.",
       result:
-        "A concept built on WhatsApp’s new Status lists: lists from chat groups, a Privacy-First mode for new contacts, a 10-minute audience fix and viewers grouped by list. Not yet tested; a 5-step validation plan is defined.",
+        "A concept built on WhatsApp’s new Status lists: lists from chat groups, a Privacy-First mode for new contacts, a 10-minute audience fix and viewers grouped by list. Not tested with users; a 5-step validation plan starts with real interviews.",
     },
     ledger: {
       designed:
         "Everything: research design, synthesis, concept, interaction and UI design, and a reference design system rebuilt from measured iOS values.",
       validated:
-        "Not yet validated with users. Real interviews are step one of the validation plan.",
+        "Not validated with users. No field interviews or usability tests have been run; real interviews are step one of the validation plan.",
       proposed: "All features are proposals. None are part of WhatsApp.",
     },
     sections: [
       {
-        id: "research-note",
-        title: "A note on the research",
-        accent: "research",
+        id: "method",
+        title: "Research method, stated plainly",
+        accent: "plainly",
         blocks: [
           {
+            type: "cards",
+            columns: 3,
+            items: [
+              {
+                kicker: "Real · cited",
+                title: "Secondary research",
+                body: "Peer-reviewed work on WhatsApp privacy (Rashidi, Camp & Vaniea, NDSS 2017), consumer guides, independent design case studies and reporting on WhatsApp’s Status lists.",
+              },
+              {
+                kicker: "Real · my analysis",
+                title: "Heuristic teardown",
+                body: "A screen-by-screen review of today’s Status privacy settings and composer against established usability heuristics.",
+              },
+              {
+                kicker: "Simulated",
+                title: "Two simulated interviews",
+                body: "Two interviews written to simulate realistic users, grounded in the published research. Used to reason about motives and stress-test ideas.",
+              },
+            ],
+          },
+          {
             type: "note",
-            title: "Real vs modelled evidence",
-            body: "Secondary research is real and cited, including peer-reviewed work on WhatsApp privacy (Rashidi, Camp & Vaniea, NDSS 2017). The twelve interviews are modelled: simulated transcripts written for twelve recruiting profiles in Sri Lanka, each built from behaviour documented in published research. They were used to reason about motives and stress-test the concept. They are not field data. Quotes from them are marked “modelled”, and counts such as “9 of 12” describe the modelled set, not a population.",
+            title: "What the simulated interviews are not",
+            body: "They are not field interviews and involve no real participants. They produced no quotes, counts or statistics that this case study relies on. Every finding below is a hypothesis built from the secondary research and the teardown, sharpened by the simulations, and still to be tested with real people.",
           },
         ],
       },
@@ -255,18 +492,12 @@ export const projects: Project[] = [
         accent: "breaks",
         blocks: [
           {
-            type: "quote",
-            text: "That sentence, I saw your status, from a superior… I felt watched. I stopped, more or less overnight.",
-            by: "P7 · bank officer, 42, Colombo",
-            modelled: true,
+            type: "p",
+            text: "Imagine a bank officer who posts a cartoon to his Status. A manager mentions seeing it. Nothing bad happens, but he stops posting anyway. The control he needed already exists, “My contacts except”, but opening it shows more than a hundred colleagues mixed in with everyone else and no way to select them together.",
           },
           {
             type: "p",
-            text: "Nothing bad happened. He stopped posting anyway. The control he needed already existed: “My contacts except”. He opened it, saw more than a hundred bank contacts mixed in with everyone else, no way to select them together, and closed it.",
-          },
-          {
-            type: "p",
-            text: "**This project is about that gap: the control exists, but using it costs more than the post is worth.**",
+            text: "**This scenario is illustrative. The project is about the gap it describes: the control exists, but using it costs more than the post is worth.**",
           },
         ],
       },
@@ -298,36 +529,34 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "Nine of the twelve modelled participants described their audience as groups: family, office, customers, tuition parents. The interface only understands individual numbers. Published work agrees: the NDSS 2017 study notes there is no custom group setting.",
+            text: "People describe an audience as a group: family, office, customers, tuition parents. The interface only understands individual numbers. Published research supports this: the NDSS 2017 study notes there is no custom group setting, and many respondents wanted to hide details from specific contacts. WhatsApp’s own move to lists points the same way.",
           },
           {
             type: "figure",
-            image: "know-the-room/ktr-05",
+            image: "know-the-room/ktr-mental-model",
             alt: "Figure comparing how people describe their audience, as one named choice such as ‘Bank colleagues’, with what the setting needs: more than 100 separate ticks across 312 contacts.",
-            caption: "The mental-model gap: the same intent as one choice, or as 100+ ticks. Illustrative, based on P7 (modelled).",
+            caption: "The mental-model gap: the same intent as one choice, or as 100+ ticks. Illustrative.",
           },
         ],
       },
       {
-        id: "findings",
-        title: "Five findings, ranked by how much they hurt",
-        accent: "ranked",
+        id: "hypotheses",
+        title: "Five hypotheses, ranked by expected severity",
+        accent: "hypotheses",
         blocks: [
           {
             type: "p",
-            text: "Findings were ranked on frequency, emotional intensity and product impact. The first two, together with the core insight, are one problem: audiences that are hard to build, quietly go out of date, and so get abandoned.",
+            text: "These are hypotheses, not measured findings. They come from the teardown and secondary research and were stress-tested with the two simulated interviews. Real interviews may confirm or overturn them.",
           },
           {
-            type: "figure",
-            image: "know-the-room/ktr-06",
-            alt: "Five ranked findings: lists rot silently because new contacts leak in; when control costs more than the post people go quiet; one audience cannot serve both shop and family; discovery happens after the damage; and silent exclusion must be protected. Each is paired with a modelled quote.",
-            caption: "Findings with counts from the modelled set.",
-          },
-          {
-            type: "figure",
-            image: "know-the-room/ktr-08",
-            alt: "Table of seven workarounds people use, such as deleting contacts before posting or using a second phone, each mapped to the missing capability and the proposed feature that replaces it.",
-            caption: "What people build when the product doesn’t. Three of seven workarounds stand in for a named audience.",
+            type: "steps",
+            items: [
+              { title: "Lists rot silently", body: "Both modes fail when you save someone new: “Except” lets them in, “Only” leaves them out, and neither tells you." },
+              { title: "Costly control leads to silence", body: "When adjusting the setting costs more than the post, people self-censor. No error, no complaint, invisible in metrics." },
+              { title: "One audience, two jobs", body: "For small sellers, Status is shop window and family album at once. Today that resolves against personal posting." },
+              { title: "Discovery after damage", body: "The setting waits to be found, three to four taps deep, often only after an unwanted viewer." },
+              { title: "Silent exclusion must survive", body: "Nobody is told they were left out. That is a feature to protect, not a bug to fix." },
+            ],
           },
         ],
       },
@@ -338,13 +567,17 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "Personas are built on what people do with the setting, not demographics: Kavindi manages it and still gets caught out, Nuwan ignores it for reach, Roshan gave up on it, Anusha never found it. Each fails at the same stage, deciding who sees the post, in a different way.",
+            text: "The personas are proto-personas: behavioural hypotheses drawn from secondary research and the simulated interviews, not composites of real participants. They describe what people do with the setting, and each fails at the same stage, deciding who sees the post, in a different way.",
           },
           {
-            type: "figure",
-            image: "know-the-room/ktr-09",
-            alt: "Four persona cards (Curator, Broadcaster, Withdrawer, Unaware) and a heatmap of pain severity by journey stage, where the ‘decide who sees’ stage is rated high for all four.",
-            caption: "Severity ratings from journey maps of the modelled data.",
+            type: "cards",
+            columns: 2,
+            items: [
+              { kicker: "A · Curator", title: "Kavindi manages it", body: "Uses “Except” and checks viewers, and still gets caught out when new contacts slip in." },
+              { kicker: "B · Broadcaster", title: "Nuwan ignores it for reach", body: "Status is his shop board. Separating hundreds of customers from family is not practical." },
+              { kicker: "C · Withdrawer", title: "Roshan gave up on it", body: "Watches daily, posts almost never. The setup cost is too high, and nobody notices he stopped." },
+              { kicker: "D · Unaware", title: "Anusha never found it", body: "Posts fully open and learns the setting exists only after something goes wrong." },
+            ],
           },
         ],
       },
@@ -373,13 +606,13 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "Twelve ideas came out of the insights. Each was mapped to a persona and an insight, then built, merged, deferred, or dropped because WhatsApp already has it. Auto-suggested starter lists were deferred: guessing “Family” from chat activity could feel like surveillance, and a wrong guess is a leak.",
+            text: "Twelve solution ideas came out of the hypotheses. Each was mapped to a persona and a hypothesis, then built, merged, deferred, or dropped because WhatsApp already has it. Auto-suggested starter lists were deferred: guessing “Family” from chat activity could feel like surveillance, and a wrong guess is a leak.",
           },
           {
             type: "figure",
             image: "know-the-room/ktr-11",
             alt: "Triage board sorting twelve solution ideas into four columns: built (six plus a guardrail), merged (three), deferred (one) and already exists (two).",
-            caption: "From twelve ideas to six.",
+            caption: "From twelve solution ideas to six.",
           },
         ],
       },
@@ -466,12 +699,12 @@ export const projects: Project[] = [
             type: "figure",
             image: "know-the-room/ktr-20",
             alt: "Emotion curve comparing current journey ratings with a projected hypothesis, plus six measures such as time to a safe audience and lapsed posters returning.",
-            caption: "A hypothesis to test, not a result. Current scores are ratings from journey mapping.",
+            caption: "A hypothesis to test, not a result. Current scores are my ratings from journey mapping.",
           },
           {
             type: "steps",
             items: [
-              { title: "Real interviews", body: "8 to 12 discovery interviews across the four behaviours, to confirm or overturn the modelled findings." },
+              { title: "Real interviews", body: "8 to 12 discovery interviews with real people across the four behaviours, to confirm or overturn the hypotheses." },
               { title: "Size it", body: "A survey (n ≥ 500, several markets) on withdrawal and workaround prevalence." },
               { title: "Concept test", body: "Group import vs manual lists vs save-time prompt, with clickable prototypes." },
               { title: "Usability test", body: "Build a safe audience on a phone with 500+ contacts; test the 10-minute window and flags." },
@@ -486,7 +719,11 @@ export const projects: Project[] = [
         blocks: [
           {
             type: "p",
-            text: "The most important user never shows up in the data. Roshan files no complaints and causes no errors; he just stops posting. Designing for him meant treating silence as a signal. And while WhatsApp’s lists answer the obvious request, any audience goes out of date the day after you define it. The most useful design work here was about timing: the moment someone is saved, and the ten minutes after a post.",
+            text: "The most important user may never show up in the data: someone who files no complaints and causes no errors, but simply stops posting. Designing for that person means treating silence as a signal. And while WhatsApp’s lists answer the obvious request, any audience goes out of date the day after you define it. The most useful design work here was about timing: the moment someone is saved, and the ten minutes after a post.",
+          },
+          {
+            type: "p",
+            text: "Being honest about the evidence is part of the work. With only secondary research and two simulated interviews, this is a well-reasoned concept, not a validated one, and the next step is talking to real people.",
           },
         ],
       },
@@ -496,7 +733,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hutch-payments",
-    index: "03",
+    index: "04",
     title: "Online bill & reload payments",
     client: "Hutch",
     logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
@@ -514,7 +751,7 @@ export const projects: Project[] = [
     problem:
       "The existing online payment flow asked subscribers to process too much at once for what are simple, frequent goals: pay a bill, or reload.",
     coverTerms: ["Pay bill", "Reload", "Confirm"],
-    featured: 3,
+    featured: 4,
     hasPage: true,
     readingTime: "3 min read",
     tldr: {
@@ -608,7 +845,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "aia-plus",
-    index: "04",
+    index: "05",
     title: "AIA+ customer experience",
     client: "AIA",
     logo: { src: "/logos/aia.svg", alt: "AIA", height: 18 },
@@ -626,7 +863,7 @@ export const projects: Project[] = [
     problem:
       "Insurance customers arrive with a goal, such as making a claim or raising a service request. The app had to be organised around those goals on mobile, web and the admin side that serves them.",
     coverTerms: ["Claims", "Service requests", "Admin portal"],
-    featured: 4,
+    featured: 5,
     hasPage: true,
     readingTime: "3 min read",
     tldr: {
@@ -706,6 +943,10 @@ export const projects: Project[] = [
             type: "p",
             text: "All of this was designed within AIA’s design system. At this scale, that is a discipline in its own right: using existing components and patterns faithfully, and keeping 600+ screens consistent with a brand the client already owns.",
           },
+          {
+            type: "p",
+            text: "Knowing that component structure well had a second benefit: it became the starting reference for the [Message Hub admin portal](/work/message-hub/), before Message Hub moved onto Omobio’s own design tokens.",
+          },
         ],
       },
     ],
@@ -714,7 +955,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hemas-care",
-    index: "05",
+    index: "06",
     title: "Hemas Care, Phase 2",
     client: "Hemas",
     kind: "client",
@@ -732,7 +973,7 @@ export const projects: Project[] = [
     problem:
       "Phase 2 had to grow a product that real patients and staff were already using, on two connected surfaces, without breaking the patterns they knew.",
     coverTerms: ["Patient app", "Admin portal", "Phase 2"],
-    featured: 5,
+    featured: 6,
     hasPage: true,
     readingTime: "3 min read",
     tldr: {
@@ -807,7 +1048,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "hutch-selfcare",
-    index: "06",
+    index: "07",
     title: "Selfcare change requests & a Super App proposal",
     client: "Hutch · Airtel",
     logo: { src: "/logos/hutch.png", alt: "Hutch", height: 16 },
@@ -908,7 +1149,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "dashboards",
-    index: "07",
+    index: "08",
     title: "Data-dense dashboards",
     client: "Hutch · Karadana",
     kind: "client",
@@ -985,7 +1226,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "reconnect",
-    index: "08",
+    index: "09",
     title: "Reconnect",
     client: "Independent product",
     kind: "independent",
@@ -1054,7 +1295,7 @@ export const projects: Project[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "buildora",
-    index: "09",
+    index: "10",
     title: "Buildora",
     client: "Independent product",
     kind: "independent",

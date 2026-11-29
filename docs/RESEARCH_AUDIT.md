@@ -135,6 +135,8 @@ Behance also lacks any commercial project. That is the main gap between your CV 
 
 ### 3.2 Critical finding: research evidence wording
 
+> **Correction, 29 November 2026.** Danindu has confirmed that Know the Room included **two simulated interviews**, not twelve. The published Behance and Medium versions (quoted below) still say twelve modelled interviews; they are out of date. The website now follows the corrected method. See `CONTENT_CORRECTIONS.md`.
+
 The *Know the Room* case study states in its research panel and its sources section:
 
 > "The twelve interviews are modelled. They are simulated transcripts written for twelve recruiting profiles in Sri Lanka, each built from behaviour documented in that published research... They are not field data."
@@ -255,3 +257,13 @@ WCAG 2.2 AA (contrast, focus visible, target size 24 px minimum, reduced motion,
 - **Public company research** was carried out for Omobio, AIA Sri Lanka, Hutch, Airtel Lanka / Dialog and Hemas. Findings are recorded in `CONTENT_INVENTORY.md` and appear on the site only inside labelled "Public context" boxes with sources.
 - **No public information** was found for "Hemas Care" as a product (public results describe the separate Hemas Health app, which was not assumed to be the same product) or for the Karadana Tea Factory.
 - **LinkedIn** remains unreviewed (auth wall).
+
+## 9. Addendum: corrections and new information (29 November 2026)
+
+| Topic | New information (from Danindu) | Effect |
+|---|---|---|
+| Know the Room research | Two simulated interviews; no field interviews | All counts, P-numbered quotes and "composite of modelled participants" claims removed from the site. Three Behance images with that wording removed; two cropped. Behance and Medium need updating by Danindu. |
+| Message Hub design system | Initial component structure based on AIA's; adapted; colour and typography bindings migrated to Omobio tokens | New "From a familiar structure to Omobio’s own foundation" section on the Message Hub case study |
+| Multi-brand admin-portal design system | Six portals (Hutch, AIA, Hemas, Airtel, SOR, Message Hub); on hold | New featured case study `/work/multi-brand-design-system/` |
+
+These facts are not on the CV. They are recorded as Danindu's direct statements in `FACT_CHECK_REPORT.md`.

@@ -6,6 +6,7 @@
 /                         Home
 /work                     Work index (all projects, grouped)
 /work/message-hub         Case study · flagship
+/work/multi-brand-design-system  Case study · on hold (added 29 Nov 2026)
 /work/know-the-room       Case study · independent concept
 /work/hutch-payments      Case study
 /work/aia-plus            Case study
@@ -144,7 +145,7 @@ type Project = {
   summary: string; problem: string; role: string; scale?: string;
   featured?: number; tier: "flagship" | "standard" | "short" | "none";
   ledger: Partial<Record<LedgerKey, string>>;
-  sections: Section[];     // typed blocks: text, diagram, image, quote(modelled flag), list
+  sections: Section[];     // typed blocks: text, diagram, image, quote(simulated flag), list
   assets: AssetRef[];      // each with approval + source
   external?: { label: string; href: string }[];
 };
@@ -159,3 +160,4 @@ A build-time check fails the build if any rendered image has `approval !== "appr
 - Routes match the sitemap above. `/work/reconnect/` was built as a short case study from CV facts (labelled in progress). Buildora stays an index row with no page.
 - Case-study template as built: breadcrumb → logo/industry/status → title → summary → meta grid → (cover) → "In short" (problem / what I did / result or status) beside the **contribution ledger** → numbered sections (`01.01`, `01.02`…) with public-context boxes, diagrams, figures, quotes, notes → original presentations → next project.
 - Contact is a shared closing section in the footer of every page (`#contact`).
+- 29 Nov 2026: added `/work/multi-brand-design-system/` (featured #2). Homepage now features six projects. Know the Room research section renamed "Research method, stated plainly".
